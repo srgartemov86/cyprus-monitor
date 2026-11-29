@@ -23928,7 +23928,7 @@
     }
   },
   "last_sweep_health": {
-    "at": "2026-11-29T08:53:56.818384+00:00",
+    "at": "2026-11-29T09:53:56.605250+00:00",
     "by_source": {},
     "down": [
       "bazaraki",
@@ -23938,10 +23938,10 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-11-29T08:53:56.828654+00:00",
+  "last_cycle_at": "2026-11-29T09:53:56.613233+00:00",
   "daily_stats": {
     "date": "2026-11-29",
-    "runs": 3,
+    "runs": 4,
     "sweep_last": 0,
     "new": 0,
     "checked": 0,
@@ -23950,7 +23950,7 @@
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-11-29T08:53:56.862971+00:00",
+    "at": "2026-11-29T09:53:56.624446+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -24365,7 +24365,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-11-29T08:55:43.459352+00:00"
+    "updated_at": "2026-11-29T09:55:43.206437+00:00"
   },
   "canary": {
     "date": "2026-11-29",
