@@ -23919,16 +23919,16 @@
   "pending_candidates": [],
   "source_cooldown": {
     "bazaraki": {
-      "fails": 1,
+      "fails": 2,
       "until": 1796616199.9669063
     },
     "zyprus": {
-      "fails": 1,
+      "fails": 2,
       "until": 1796616199.9669063
     }
   },
   "last_sweep_health": {
-    "at": "2026-12-07T06:54:07.237168+00:00",
+    "at": "2026-12-07T07:54:04.538420+00:00",
     "by_source": {},
     "down": [
       "bazaraki",
@@ -23938,10 +23938,10 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-07T06:54:07.247371+00:00",
+  "last_cycle_at": "2026-12-07T07:54:04.546555+00:00",
   "daily_stats": {
     "date": "2026-12-07",
-    "runs": 2,
+    "runs": 3,
     "sweep_last": 0,
     "new": 0,
     "checked": 0,
@@ -23950,7 +23950,7 @@
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-07T06:54:07.313416+00:00",
+    "at": "2026-12-07T07:54:04.605575+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -24365,7 +24365,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-07T06:55:56.239547+00:00"
+    "updated_at": "2026-12-07T07:55:55.120617+00:00"
   },
   "canary": {
     "date": "2026-12-07",
