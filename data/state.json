@@ -24090,7 +24090,7 @@
       "district": "Larnaca (Dekeleia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:48.823622+00:00",
-      "last_seen_at": "2026-12-24T15:30:07.946201+00:00",
+      "last_seen_at": "2026-12-24T16:54:08.957676+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -25804,23 +25804,6 @@
       "municipality": "Limassol",
       "source": "zyprus.com",
       "date": ""
-    },
-    {
-      "id": "6865662",
-      "title": "Shop in dekeleia",
-      "price": 2500,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/52/70/5270957229d19aa0a92a3120ef2531b5.webp",
-      "date": "Yesterday",
-      "url": "https://www.bazaraki.com/adv/6865662_shop-in-dekeleia/",
-      "district_label": "Larnaca — Dekeleia",
-      "municipality": "Larnaca",
-      "type": "Shops, showrooms",
-      "source": "bazaraki.com",
-      "area": 120.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "_send_retry": 1
     }
   ],
   "source_cooldown": {},
@@ -25841,23 +25824,23 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-24T15:33:54.782626+00:00",
+  "last_cycle_at": "2026-12-24T16:54:08.957691+00:00",
   "daily_stats": {
     "date": "2026-12-24",
-    "runs": 11,
+    "runs": 12,
     "sweep_last": 0,
     "new": 26,
-    "checked": 24,
+    "checked": 28,
     "rejects": 22,
     "passes": 6,
     "duplicates": 3
   },
   "last_cycle_stats": {
-    "at": "2026-12-24T15:33:54.800614+00:00",
+    "at": "2026-12-24T16:54:08.969473+00:00",
     "sweep_raw": 0,
     "new": 0,
-    "passes": 1,
-    "rejects": 11,
+    "passes": 0,
+    "rejects": 0,
     "sources_down": []
   },
   "sent_messages": {
@@ -26289,7 +26272,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-24T15:40:05.614603+00:00"
+    "updated_at": "2026-12-24T16:54:19.232877+00:00"
   },
   "canary": {
     "date": "2026-12-24",
@@ -26300,6 +26283,6 @@
       "zyprus_detail": "skip: no live listing"
     }
   },
-  "daily_digest_sent": "2026-12-23",
+  "daily_digest_sent": "2026-12-24",
   "version": 18
 }
