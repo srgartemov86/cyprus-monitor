@@ -26,6 +26,8 @@ VERBOSE = os.environ.get('PIZZA_QUIET') != '1'
 UA = ('Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36')
 
+import geonode
+
 STATE_PATH = os.path.join(os.environ.get('CY_DATA', '/Users/dodo/cyprus-monitor-cloud/data'), 'state.json')
 _KEY_PREFIXES = ('bazaraki_', 'zyprus_', 'dot_')
 
@@ -69,18 +71,28 @@ class _Resp:
 def bz_get(url, timeout=35, attempts=4):
     """GET bazaraki: curl_cffi + резидентный CY-прокси, ротация sid при неудаче.
     Без прокси (локальный запуск без HALO_PROXY) одна прямая попытка."""
+    is_img = bool(re.search(r'\.(webp|jpe?g|png|avif)(?:[?#]|$)', url, re.I))
+    if geonode.ENABLED and not is_img:
+        return geonode.get(url, 'CY')
+    headers = {'Accept-Language': 'en-GB,en;q=0.9'}
+    if is_img:  # без заголовков картинки CDN отдаёт Cloudflare-заглушку (24.12.2026)
+        headers.update({'Referer': BZ_BASE + '/', 'Sec-Fetch-Dest': 'image',
+                        'Sec-Fetch-Mode': 'no-cors', 'Sec-Fetch-Site': 'same-site',
+                        'Accept': 'image/avif,image/webp,image/*,*/*;q=0.8'})
     from curl_cffi import requests as cffi
     last = None
-    n = attempts if _RES_PROXY else 1
+    # картинки API не отдаёт: при Geonode качаем напрямую браузерным отпечатком
+    use_px = bool(_RES_PROXY) and not geonode.ENABLED
+    n = attempts if use_px else 2
     for i in range(n):
         proxies = None
-        if _RES_PROXY:
+        if use_px:
             pr = re.sub(r'^(https?://[^:]+)', rf'\1__sid.cy{_bz_sid[0]}', _RES_PROXY, count=1)
             proxies = {'http': pr, 'https': pr}
         try:
             r = cffi.get(url, impersonate=_IMPS[i % len(_IMPS)], timeout=timeout,
                          proxies=proxies, allow_redirects=True,
-                         headers={'Accept-Language': 'en-GB,en;q=0.9'})
+                         headers=headers)
             if r.status_code == 200 and 'Just a moment' not in r.text[:3000]:
                 return r
             last = r
@@ -253,6 +265,9 @@ def sweep_bazaraki(pages=6):
     for c in cands:
         if c['id'] in known or fetched >= BZ_DETAIL_CAP:
             continue
+        # запас: zyprus-свип, канарейка и проверка снятых; остальное доберёт следующий свип
+        if geonode.ENABLED and geonode.remaining() <= 8:
+            continue
         r = bz_get(c['url'])
         fetched += 1
         ad = bz_ad_from_html(r.text, c['id']) if (r is not None and r.status_code == 200) else None
@@ -363,6 +378,8 @@ ZY_LIST = ZY_BASE + '/search/rent/grid?type%5B5%5D=5&type%5B17%5D=17&type%5B355%
 def zy_get(url, timeout=35):
     """Сначала напрямую (с Mac работает), при неудаче через CY-прокси: с раннера
     GitHub первый боевой прогон 17.10 отдал zyprus как источник down."""
+    if geonode.ENABLED:
+        return geonode.get(url, 'CY')
     from curl_cffi import requests as cffi
     routes = [None]
     if _RES_PROXY:

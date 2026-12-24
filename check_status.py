@@ -19,6 +19,8 @@ Stale-grace: не проверяем лоты моложе MIN_AGE_HOURS (first_
 import json, re, subprocess, time, sys, os, datetime as dt
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+import curl_sweep
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 STATE_PATH = os.path.join(os.environ.get('CY_DATA', '/Users/dodo/cyprus-monitor-cloud/data'), 'state.json')
@@ -59,7 +61,6 @@ def fetch(url, timeout=25):
     """Returns (http_code, size, title, closed) or ('ERR', 0, '<error>', None)."""
     if 'bazaraki.com' in url:
         try:
-            import curl_sweep
             r = curl_sweep.bz_get(url, timeout=timeout, attempts=2)
             if r is None:
                 return 'ERR', 0, 'bazaraki block after retries', None
@@ -76,7 +77,6 @@ def fetch(url, timeout=25):
 
     if 'zyprus.com' in url:
         try:
-            import curl_sweep
             r = curl_sweep.zy_get(url, timeout=timeout)  # Cloudflare на DC-IP: напрямую, затем прокси
             if r is None:
                 return 'ERR', 0, 'zyprus challenge after retries', None
@@ -143,6 +143,13 @@ def main():
     for src, items in by_source.items():
         items.sort(key=lambda x: str(state['listings'][x[0]].get('last_seen_at') or ''))
         cap = MAX_PER_CYCLE_PER_SOURCE.get(src, 10)
+        if curl_sweep.geonode.ENABLED:
+            # Лимит страниц: что видно в выдаче, то живо. Проверяем только пропавшие
+            # из неё >48 ч, по чуть-чуть и только в прогоне со свипом.
+            old = (now - dt.timedelta(hours=48)).isoformat()
+            items = [x for x in items
+                     if str(state['listings'][x[0]].get('last_seen_at') or '') < old]
+            cap = 4 if curl_sweep.geonode.hours_since_sweep() < 1 else 0
         plan.append((src, items[:cap], items[cap:]))
         print(f'  {src:15} candidates={len(items):>3} checking={min(cap,len(items)):>2} deferred={max(0,len(items)-cap):>3}')
 

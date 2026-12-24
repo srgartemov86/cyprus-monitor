@@ -59,6 +59,9 @@ jobs:
           SURGE_LOGIN: ${{ secrets.SURGE_LOGIN }}
           SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # Есть ключ Geonode → bazaraki и zyprus через него, иначе через прокси
+          GEONODE_API_KEY: ${{ secrets.GEONODE_API_KEY }}
+          GEONODE_DAILY_CAP: ${{ vars.GEONODE_DAILY_CAP }}
           HALO_PROXY: ${{ secrets.HALO_PROXY }}
           PIZZA_QUIET: '1'
 

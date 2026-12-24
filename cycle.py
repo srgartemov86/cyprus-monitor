@@ -1083,8 +1083,14 @@ def run_process():
         # 3 провала подряд → пауза 6 ч, затем одна разведочная попытка.
         _cool = s.setdefault('source_cooldown', {})
         _now_ts = time.time()
+        # Бесплатный Geonode: 1500 стр./мес, свип раз в 8 ч. Между свипами прогон
+        # только добирает очередь и обновляет карту, источники не считаются down.
+        _gn = curl_sweep.geonode
+        _sweep_due = not _gn.ENABLED or _gn.hours_since_sweep() >= _gn.SWEEP_EVERY_H
+        if not _sweep_due:
+            print('  geonode: sweep not due, skipped', file=sys.stderr)
 
-        for name, fn, pages in [
+        for name, fn, pages in [] if not _sweep_due else [
             # 4 типа × ≤6 стр. по всему Кипру (замер 17.10: 165 лотов на 5 стр.)
             ('bazaraki', curl_sweep.sweep_bazaraki, 6),
             ('zyprus', curl_sweep.sweep_zyprus, 3),  # ~30 лотов на 2 стр.
@@ -1114,8 +1120,17 @@ def run_process():
             d['cards'] += 1
             if l.get('price') and l.get('area'):
                 d['parsed'] += 1
-        s['last_sweep_health'] = {'at': now_iso(), 'by_source': _sw,
-                                  'down': list(sources_down)}
+        if _sweep_due:
+            s['last_sweep_health'] = {'at': now_iso(), 'by_source': _sw,
+                                      'down': list(sources_down)}
+            if _gn.ENABLED and not DRY_RUN and all_l:
+                _gn.mark_sweep()
+            if _gn.ENABLED:
+                # Лот виден в выдаче = жив: check_status проверяет только пропавшие
+                for l in all_l:
+                    _r = s['listings'].get(f"{(l.get('source') or '?').split('.')[0]}_{l.get('id')}")
+                    if _r:
+                        _r['last_seen_at'] = now_iso()
 
         # Prefilter — same logic as curl_sweep.main()
         filtered = []
