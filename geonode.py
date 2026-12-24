@@ -23,6 +23,8 @@ DAILY_CAP = int(os.environ.get('GEONODE_DAILY_CAP') or 46)  # 46 × 31 < 1500
 SWEEP_EVERY_H = 8  # при сетке 05–16 UTC это два свипа в сутки
 USAGE_PATH = os.path.join(os.environ.get('CY_DATA', '/Users/dodo/cyprus-monitor-cloud/data'),
                           'geonode_usage.json')
+MIN_GAP_S = 6.5  # чаще API отвечает 429 (24.12.2026)
+_last = [0.0]
 _lock = threading.Lock()  # тариф: concurrency 1, check_status ходит потоками
 
 
@@ -75,6 +77,8 @@ def get(url, country, timeout=90, attempts=3):
                 print(f'  geonode: daily cap {DAILY_CAP} reached', file=sys.stderr)
                 return None
             code = None
+            time.sleep(max(0, _last[0] + MIN_GAP_S - time.time()))
+            _last[0] = time.time()
             try:
                 r = requests.post(API, headers={'X-Api-Key': KEY}, timeout=timeout,
                                   json={'url': url, 'formats': ['html'],

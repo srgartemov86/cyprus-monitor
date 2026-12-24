@@ -1262,6 +1262,10 @@ def run_process():
             # else: new OR zombie (no terminal status) — fall through to detail-fetch
 
             html, status = fetch_html(cand['url'])
+            if not html and curl_sweep.geonode.ENABLED and curl_sweep.geonode.remaining() <= 0:
+                # суточный лимит страниц: это не сбой лота, ждёт завтра без счётчика неудач
+                s['pending_candidates'].append(cand)
+                continue
             if not html and int(cand.get('_fetch_fails') or 0) < 6:
                 # bazaraki за Cloudflare: сбой загрузки через прокси не значит, что лот
                 # плохой. Возвращаем в очередь без строки в Rejected (иначе дубль
