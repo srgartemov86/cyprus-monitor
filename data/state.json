@@ -26725,16 +26725,16 @@
   ],
   "source_cooldown": {
     "bazaraki": {
-      "fails": 1,
+      "fails": 2,
       "until": 0
     },
     "zyprus": {
-      "fails": 1,
+      "fails": 2,
       "until": 0
     }
   },
   "last_sweep_health": {
-    "at": "2026-12-25T15:54:03.102424+00:00",
+    "at": "2026-12-25T16:54:03.026659+00:00",
     "by_source": {},
     "down": [
       "bazaraki",
@@ -26744,19 +26744,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-25T15:54:03.108338+00:00",
+  "last_cycle_at": "2026-12-25T16:54:03.033362+00:00",
   "daily_stats": {
     "date": "2026-12-25",
-    "runs": 11,
+    "runs": 12,
     "sweep_last": 0,
     "new": 19,
-    "checked": 75,
+    "checked": 81,
     "rejects": 12,
     "passes": 1,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-25T15:54:03.145889+00:00",
+    "at": "2026-12-25T16:54:03.040261+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -27195,7 +27195,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-25T15:54:12.941084+00:00"
+    "updated_at": "2026-12-25T16:54:12.551525+00:00"
   },
   "canary": {
     "date": "2026-12-25",
@@ -27206,6 +27206,6 @@
       "zyprus_detail": "skip: no live listing"
     }
   },
-  "daily_digest_sent": "2026-12-24",
+  "daily_digest_sent": "2026-12-25",
   "version": 18
 }
