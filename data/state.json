@@ -25764,7 +25764,7 @@
       "district": "Nicosia (Strovolos - Chryseleousa)",
       "subdistrict": null,
       "first_seen_at": "2026-12-25T07:01:12.637104+00:00",
-      "last_seen_at": "2026-12-25T07:01:12.637108+00:00",
+      "last_seen_at": "2026-12-25T07:53:59.790496+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25967,7 +25967,7 @@
       "district": "Limassol (Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-25T07:01:25.709652+00:00",
-      "last_seen_at": "2026-12-25T07:05:14.592787+00:00",
+      "last_seen_at": "2026-12-25T07:53:59.790503+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -26551,28 +26551,69 @@
         "residents_500_osm_raw": 2331
       },
       "scored_at": "2026-12-25T07:03:09.004212+00:00"
+    },
+    "bazaraki_6358875": {
+      "source": "bazaraki.com",
+      "id": "6358875",
+      "url": "https://www.bazaraki.com/adv/6358875_office-whole-floor-office-nicosia-strovolos-ap-varnavas-and-ag-m/",
+      "title": "Office, nicosia, strovolos, ap. varnavas and ag. makar",
+      "area_m2": 180.0,
+      "price_eur": 2200,
+      "floor": null,
+      "address": "",
+      "district": "Nicosia (Strovolos - Ap. Varnavas and Ag. Makar.)",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-25T07:53:59.786408+00:00",
+      "last_seen_at": "2026-12-25T07:53:59.786424+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "Location • Fully renovated office, area located in a quiet neighborhood off Athalassas Avenue in Strovolos. • Close to all essential services and amenities. External Features • Single-storey office area on a 567 sq.m. plot. • Beautiful yard with large mature trees. Internal Features • Covered internal area 180 sq.m. • Fully renovated interior with external thermal insulation and thermally insulated aluminum windows. • Reception area plus 4 different offices • Sepated kitchen. • One full bathroom and additional toilet. Advantages – Special Features • Photovoltaic system. • Underfloor heating. • Air conditioning units. • External thermal insulation and thermally insulated aluminum windows. • Provision for wired internet network. • Garage on both sides of the office with capacity for up to 4 cars. • Auxiliary house / storage room. • Energy Efficiency Certificate: B+.",
+      "geo_lat": 35.139142,
+      "geo_lon": 33.375345,
+      "geo_source": "detail",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/48/69/486924b0b98bafc7297e4f5758ccb732.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/48/69/486924b0b98bafc7297e4f5758ccb732.webp",
+        "https://cdn1.bazaraki.com/media/cache1/a9/e0/a9e01228bed183cfe53c7c04cc9516ab.webp"
+      ],
+      "rejected": true,
+      "score": 26,
+      "score_data": {
+        "score": 26,
+        "formula": "cy-v1",
+        "residents_500": 2895,
+        "residents_1000": 13334,
+        "transit_300": 1,
+        "shops_300": 4,
+        "food_400": 1,
+        "offices_500": 14,
+        "edu_500": 1,
+        "competitors_200": 0,
+        "sea_500": false,
+        "nearest_dodo_km": 2.53,
+        "breakdown": {
+          "catchment": 0.36,
+          "secondary": 0.44,
+          "transit": 0.17,
+          "retail": 0.13,
+          "food": 0.05,
+          "daytime": 0.45,
+          "sea": 0.0,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 2895
+      },
+      "scored_at": "2026-12-25T07:54:00.957958+00:00"
     }
   },
   "pending_candidates": [
-    {
-      "id": "6358875",
-      "title": "Office, nicosia, strovolos, ap. varnavas and ag. makar",
-      "price": 2200,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/09/d6/09d65ee4e918412b60939572396ee574.webp",
-      "date": "Yesterday",
-      "url": "https://www.bazaraki.com/adv/6358875_office-whole-floor-office-nicosia-strovolos-ap-varnavas-and-ag-m/",
-      "district_label": "Nicosia — Strovolos - Ap. Varnavas and Ag. Makar.",
-      "municipality": "Nicosia",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 180.0,
-      "postal_code": "2012",
-      "is_closed": false,
-      "street": "",
-      "lat": 35.139142,
-      "lon": 33.375345,
-      "geo_approx": false
-    },
     {
       "id": "6866260",
       "title": "2721794 - office limassol city, 120 sq.m.",
@@ -26680,44 +26721,6 @@
       "municipality": "Limassol",
       "source": "zyprus.com",
       "date": ""
-    },
-    {
-      "id": "6905909",
-      "title": "Office in strovolos",
-      "price": 1800,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/f5/5e/f55e35dc75e8f3f0a005f703cd5a703f.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6905909_office-in-strovolos-stavros/",
-      "district_label": "Nicosia — Strovolos - Chryseleousa",
-      "municipality": "Nicosia",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 139.0,
-      "postal_code": "2064",
-      "is_closed": false,
-      "street": "",
-      "lat": 35.15878984423735,
-      "lon": 33.35253075510985,
-      "geo_approx": false
-    },
-    {
-      "id": "6930022",
-      "title": "Fully renovated 165 m² office on nikou & despinas pattichi ave, agios georgios",
-      "price": 3000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/f9/39/f9399a2ebcaa2277a3d708ad887c1cb8.webp",
-      "date": "3 hours ago",
-      "url": "https://www.bazaraki.com/adv/6930022_fully-renovated-165-m2-office-on-nikou-despinas-pattichi-ave-agios-georgios/",
-      "district_label": "Limassol — Limassol - Agios Georgios",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 165.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.68981127200532,
-      "lon": 33.021203561177394,
-      "geo_approx": false
     }
   ],
   "source_cooldown": {},
@@ -26738,23 +26741,23 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-25T07:04:58.418193+00:00",
+  "last_cycle_at": "2026-12-25T07:54:00.957979+00:00",
   "daily_stats": {
     "date": "2026-12-25",
-    "runs": 1,
-    "sweep_last": 573,
+    "runs": 2,
+    "sweep_last": 0,
     "new": 19,
-    "checked": 12,
-    "rejects": 11,
+    "checked": 21,
+    "rejects": 12,
     "passes": 1,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-25T07:04:58.453654+00:00",
-    "sweep_raw": 573,
-    "new": 19,
-    "passes": 1,
-    "rejects": 11,
+    "at": "2026-12-25T07:54:00.971517+00:00",
+    "sweep_raw": 0,
+    "new": 0,
+    "passes": 0,
+    "rejects": 1,
     "sources_down": []
   },
   "sent_messages": {
@@ -27186,7 +27189,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-25T07:11:04.027475+00:00"
+    "updated_at": "2026-12-25T07:54:14.579868+00:00"
   },
   "canary": {
     "date": "2026-12-25",
