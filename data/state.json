@@ -27262,7 +27262,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-12-26T07:01:54.482398+00:00",
-      "last_seen_at": "2026-12-26T07:01:54.482401+00:00",
+      "last_seen_at": "2026-12-26T08:54:08.359292+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27330,7 +27330,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-26T07:02:01.180951+00:00",
-      "last_seen_at": "2026-12-26T07:02:01.180953+00:00",
+      "last_seen_at": "2026-12-26T08:54:08.359309+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27405,44 +27405,6 @@
     }
   },
   "pending_candidates": [
-    {
-      "id": "6866404",
-      "title": "Office in agios theodoros",
-      "price": 2500,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/12/f1/12f1005287733ff3b4f9aa1cf262dd6c.webp",
-      "date": "1 day ago",
-      "url": "https://www.bazaraki.com/adv/6866404_office-in-agios-theodoros/",
-      "district_label": "Paphos — Paphos - Agios Theodoros",
-      "municipality": "Paphos",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 170.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.773910318355675,
-      "lon": 32.423888688958186,
-      "geo_approx": true
-    },
-    {
-      "id": "6866485",
-      "title": "Office in neapoli",
-      "price": 2000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/1f/05/1f05016065031efc0c3dc993986a7283.webp",
-      "date": "1 day ago",
-      "url": "https://www.bazaraki.com/adv/6866485_office-in-neapoli/",
-      "district_label": "Limassol — Limassol - Neapolis",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 100.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.69414766359175,
-      "lon": 33.06673579523733,
-      "geo_approx": true
-    },
     {
       "id": "6866228",
       "title": "Office in mesa geitonia",
@@ -27627,19 +27589,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-26T07:54:03.628553+00:00",
+  "last_cycle_at": "2026-12-26T08:54:08.359893+00:00",
   "daily_stats": {
     "date": "2026-12-26",
-    "runs": 2,
+    "runs": 3,
     "sweep_last": 0,
     "new": 21,
-    "checked": 24,
+    "checked": 35,
     "rejects": 11,
     "passes": 1,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-26T07:54:03.636700+00:00",
+    "at": "2026-12-26T08:54:08.375847+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -28075,7 +28037,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-26T07:54:16.076712+00:00"
+    "updated_at": "2026-12-26T08:54:18.780691+00:00"
   },
   "canary": {
     "date": "2026-12-26",
