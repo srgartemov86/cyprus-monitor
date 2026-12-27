@@ -28251,6 +28251,44 @@
   },
   "pending_candidates": [
     {
+      "id": "6865221",
+      "title": "Office , strovolos, nicosia",
+      "price": 2100,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/ad/8d/ad8df21155361a7abc2f2d0ff39722a1.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6865221_office-strovolos-nicosia/",
+      "district_label": "Nicosia — Strovolos - Stavros",
+      "municipality": "Nicosia",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 196.0,
+      "postal_code": "2027",
+      "is_closed": false,
+      "street": "",
+      "lat": 35.15204909815745,
+      "lon": 33.35916384014508,
+      "geo_approx": false
+    },
+    {
+      "id": "6928686",
+      "title": "Office-workshop",
+      "price": 1350,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/67/99/679930603d8b920aded8f7b9b4e08e5f.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6928686_office-workshop/",
+      "district_label": "Limassol — Limassol - Kapsalos",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 120.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.698569200000016,
+      "lon": 33.0296932,
+      "geo_approx": false
+    },
+    {
       "id": "6928562",
       "title": "Office in germasogeia, limassol",
       "price": 6000,
@@ -28447,44 +28485,6 @@
       "lat": 34.67721332071103,
       "lon": 33.049417734146125,
       "geo_approx": false
-    },
-    {
-      "id": "6865221",
-      "title": "Office , strovolos, nicosia",
-      "price": 2100,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/ad/8d/ad8df21155361a7abc2f2d0ff39722a1.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6865221_office-strovolos-nicosia/",
-      "district_label": "Nicosia — Strovolos - Stavros",
-      "municipality": "Nicosia",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 196.0,
-      "postal_code": "2027",
-      "is_closed": false,
-      "street": "",
-      "lat": 35.15204909815745,
-      "lon": 33.35916384014508,
-      "geo_approx": false
-    },
-    {
-      "id": "6928686",
-      "title": "Office-workshop",
-      "price": 1350,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/67/99/679930603d8b920aded8f7b9b4e08e5f.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6928686_office-workshop/",
-      "district_label": "Limassol — Limassol - Kapsalos",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 120.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.698569200000016,
-      "lon": 33.0296932,
-      "geo_approx": false
     }
   ],
   "source_cooldown": {},
@@ -28505,19 +28505,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-27T12:54:07.665079+00:00",
+  "last_cycle_at": "2026-12-27T13:54:06.002191+00:00",
   "daily_stats": {
     "date": "2026-12-27",
-    "runs": 8,
+    "runs": 9,
     "sweep_last": 0,
     "new": 26,
-    "checked": 96,
+    "checked": 108,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-27T12:54:07.680703+00:00",
+    "at": "2026-12-27T13:54:06.009930+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -28953,7 +28953,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-27T12:54:17.682175+00:00"
+    "updated_at": "2026-12-27T13:54:15.145642+00:00"
   },
   "canary": {
     "date": "2026-12-27",
