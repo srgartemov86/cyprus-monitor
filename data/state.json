@@ -28251,6 +28251,38 @@
   },
   "pending_candidates": [
     {
+      "id": "6928450",
+      "title": "Office, limassol, agios nektarios",
+      "price": 1900,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/cf/bd/cfbd21a3bdca864057ac39c90824b431.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6928450_office-limassol-agios-nektarios/",
+      "district_label": "Limassol — Limassol - Agios Nektarios",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 98.0,
+      "postal_code": "3025",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.68973016547851,
+      "lon": 33.043538414634654,
+      "geo_approx": true
+    },
+    {
+      "id": "45259",
+      "url": "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol",
+      "title": "Shop 100 SQM For Rent",
+      "price": 2200,
+      "area": 100.0,
+      "type": "Shop",
+      "street": "",
+      "district_label": "Limassol — Limassol City Centre",
+      "municipality": "Limassol",
+      "source": "zyprus.com",
+      "date": ""
+    },
+    {
       "id": "6866167",
       "title": "Office in agia zoni",
       "price": 3600,
@@ -28453,38 +28485,6 @@
       "lat": 34.6772968,
       "lon": 33.0496687,
       "geo_approx": false
-    },
-    {
-      "id": "6928450",
-      "title": "Office, limassol, agios nektarios",
-      "price": 1900,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/cf/bd/cfbd21a3bdca864057ac39c90824b431.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6928450_office-limassol-agios-nektarios/",
-      "district_label": "Limassol — Limassol - Agios Nektarios",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 98.0,
-      "postal_code": "3025",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.68973016547851,
-      "lon": 33.043538414634654,
-      "geo_approx": true
-    },
-    {
-      "id": "45259",
-      "url": "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol",
-      "title": "Shop 100 SQM For Rent",
-      "price": 2200,
-      "area": 100.0,
-      "type": "Shop",
-      "street": "",
-      "district_label": "Limassol — Limassol City Centre",
-      "municipality": "Limassol",
-      "source": "zyprus.com",
-      "date": ""
     }
   ],
   "source_cooldown": {},
@@ -28505,19 +28505,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-27T11:54:01.161341+00:00",
+  "last_cycle_at": "2026-12-27T12:01:33.180197+00:00",
   "daily_stats": {
     "date": "2026-12-27",
-    "runs": 6,
+    "runs": 7,
     "sweep_last": 0,
     "new": 26,
-    "checked": 72,
+    "checked": 84,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-27T11:54:01.206974+00:00",
+    "at": "2026-12-27T12:01:33.229791+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -28953,7 +28953,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-27T11:54:11.786070+00:00"
+    "updated_at": "2026-12-27T12:01:42.782879+00:00"
   },
   "canary": {
     "date": "2026-12-27",
