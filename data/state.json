@@ -28251,6 +28251,44 @@
   },
   "pending_candidates": [
     {
+      "id": "6865248",
+      "title": "Office in agia zoni, limassol",
+      "price": 3500,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/a9/51/a951d3fc79aeaa3aebdc92d5d5707b8a.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6865248_office-in-agia-zoni-limassol/",
+      "district_label": "Limassol — Limassol - Agia Zoni",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 90.0,
+      "postal_code": "3032",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.68532179909937,
+      "lon": 33.04325281016044,
+      "geo_approx": true
+    },
+    {
+      "id": "6928896",
+      "title": "Seafront office on molos, limassol",
+      "price": 5000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/2e/5f/2e5f161b27ee24c07129d32c617ff924.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6928896_seafront-office-on-molos-limassol/",
+      "district_label": "Limassol — Limassol - Agia Napa",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 171.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.67721332071103,
+      "lon": 33.049417734146125,
+      "geo_approx": false
+    },
+    {
       "id": "6865221",
       "title": "Office , strovolos, nicosia",
       "price": 2100,
@@ -28447,44 +28485,6 @@
       "lat": 34.6903627,
       "lon": 33.0320815,
       "geo_approx": false
-    },
-    {
-      "id": "6865248",
-      "title": "Office in agia zoni, limassol",
-      "price": 3500,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/a9/51/a951d3fc79aeaa3aebdc92d5d5707b8a.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6865248_office-in-agia-zoni-limassol/",
-      "district_label": "Limassol — Limassol - Agia Zoni",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 90.0,
-      "postal_code": "3032",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.68532179909937,
-      "lon": 33.04325281016044,
-      "geo_approx": true
-    },
-    {
-      "id": "6928896",
-      "title": "Seafront office on molos, limassol",
-      "price": 5000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/2e/5f/2e5f161b27ee24c07129d32c617ff924.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6928896_seafront-office-on-molos-limassol/",
-      "district_label": "Limassol — Limassol - Agia Napa",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 171.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.67721332071103,
-      "lon": 33.049417734146125,
-      "geo_approx": false
     }
   ],
   "source_cooldown": {},
@@ -28505,19 +28505,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-27T13:54:06.002191+00:00",
+  "last_cycle_at": "2026-12-27T14:54:09.524167+00:00",
   "daily_stats": {
     "date": "2026-12-27",
-    "runs": 9,
+    "runs": 10,
     "sweep_last": 0,
     "new": 26,
-    "checked": 108,
+    "checked": 120,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-27T13:54:06.009930+00:00",
+    "at": "2026-12-27T14:54:09.563302+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -28953,7 +28953,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-27T13:54:15.145642+00:00"
+    "updated_at": "2026-12-27T14:54:19.821276+00:00"
   },
   "canary": {
     "date": "2026-12-27",
