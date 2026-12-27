@@ -28251,6 +28251,44 @@
   },
   "pending_candidates": [
     {
+      "id": "6928562",
+      "title": "Office in germasogeia, limassol",
+      "price": 6000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/08/1e/081e8c73b702e7a0d5ea03dd147735e1.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6928562_office-in-germasogeia-limassol/",
+      "district_label": "Limassol — Germasogeia",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 200.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.70600967684898,
+      "lon": 33.08496005758299,
+      "geo_approx": false
+    },
+    {
+      "id": "6839285",
+      "title": "Seaview office, limassol",
+      "price": 4250,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/7a/33/7a33498d3e6d893bee464b7cc7b45d43.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6839285_office-in-historical-center-limassol/",
+      "district_label": "Limassol — Historical Center",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 165.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.6772968,
+      "lon": 33.0496687,
+      "geo_approx": false
+    },
+    {
       "id": "6928450",
       "title": "Office, limassol, agios nektarios",
       "price": 1900,
@@ -28447,44 +28485,6 @@
       "lat": 34.698569200000016,
       "lon": 33.0296932,
       "geo_approx": false
-    },
-    {
-      "id": "6928562",
-      "title": "Office in germasogeia, limassol",
-      "price": 6000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/08/1e/081e8c73b702e7a0d5ea03dd147735e1.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6928562_office-in-germasogeia-limassol/",
-      "district_label": "Limassol — Germasogeia",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 200.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.70600967684898,
-      "lon": 33.08496005758299,
-      "geo_approx": false
-    },
-    {
-      "id": "6839285",
-      "title": "Seaview office, limassol",
-      "price": 4250,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/7a/33/7a33498d3e6d893bee464b7cc7b45d43.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6839285_office-in-historical-center-limassol/",
-      "district_label": "Limassol — Historical Center",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 165.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.6772968,
-      "lon": 33.0496687,
-      "geo_approx": false
     }
   ],
   "source_cooldown": {},
@@ -28505,19 +28505,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-27T12:01:33.180197+00:00",
+  "last_cycle_at": "2026-12-27T12:54:07.665079+00:00",
   "daily_stats": {
     "date": "2026-12-27",
-    "runs": 7,
+    "runs": 8,
     "sweep_last": 0,
     "new": 26,
-    "checked": 84,
+    "checked": 96,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-27T12:01:33.229791+00:00",
+    "at": "2026-12-27T12:54:07.680703+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -28953,7 +28953,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-27T12:01:42.782879+00:00"
+    "updated_at": "2026-12-27T12:54:17.682175+00:00"
   },
   "canary": {
     "date": "2026-12-27",
