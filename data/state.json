@@ -28251,6 +28251,32 @@
   },
   "pending_candidates": [
     {
+      "id": "6866081",
+      "title": "Office in neapoli",
+      "price": 2000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/28/06/28061603ee615d42c49931e6da105d4f.webp",
+      "date": "3 days ago",
+      "url": "https://www.bazaraki.com/adv/6866081_office-in-neapoli/",
+      "district_label": "Limassol — Limassol - Neapolis",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 110.0
+    },
+    {
+      "id": "6866078",
+      "title": "Office in mesa geitonia",
+      "price": 4450,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/d3/86/d386624f7da363c75addc90f0edb5fbc.webp",
+      "date": "3 days ago",
+      "url": "https://www.bazaraki.com/adv/6866078_office-in-mesa-geitonia/",
+      "district_label": "Limassol — Limassol - Mesa Geitonia",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 185.0
+    },
+    {
       "id": "6865616",
       "title": "Office in limassol - ch6175",
       "price": 2000,
@@ -28459,32 +28485,6 @@
       "type": "Offices",
       "source": "bazaraki.com",
       "area": 150.0
-    },
-    {
-      "id": "6866081",
-      "title": "Office in neapoli",
-      "price": 2000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/28/06/28061603ee615d42c49931e6da105d4f.webp",
-      "date": "3 days ago",
-      "url": "https://www.bazaraki.com/adv/6866081_office-in-neapoli/",
-      "district_label": "Limassol — Limassol - Neapolis",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 110.0
-    },
-    {
-      "id": "6866078",
-      "title": "Office in mesa geitonia",
-      "price": 4450,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/d3/86/d386624f7da363c75addc90f0edb5fbc.webp",
-      "date": "3 days ago",
-      "url": "https://www.bazaraki.com/adv/6866078_office-in-mesa-geitonia/",
-      "district_label": "Limassol — Limassol - Mesa Geitonia",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 185.0
     }
   ],
   "source_cooldown": {},
@@ -28505,19 +28505,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-27T09:54:00.032331+00:00",
+  "last_cycle_at": "2026-12-27T10:53:57.801208+00:00",
   "daily_stats": {
     "date": "2026-12-27",
-    "runs": 4,
+    "runs": 5,
     "sweep_last": 0,
     "new": 26,
-    "checked": 48,
+    "checked": 60,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-27T09:54:00.040193+00:00",
+    "at": "2026-12-27T10:53:57.812112+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -28953,7 +28953,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-27T09:54:09.603993+00:00"
+    "updated_at": "2026-12-27T10:54:06.757533+00:00"
   },
   "canary": {
     "date": "2026-12-27",
