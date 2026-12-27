@@ -24855,35 +24855,8 @@
         "price=1000"
       ],
       "score": 67,
-      "score_data": {
-        "score": 67,
-        "formula": "cy-v1",
-        "residents_500": 5635,
-        "residents_1000": 21122,
-        "transit_300": 7,
-        "shops_300": 13,
-        "food_400": 16,
-        "offices_500": 32,
-        "edu_500": 4,
-        "competitors_200": 3,
-        "sea_500": false,
-        "nearest_dodo_km": 1.12,
-        "breakdown": {
-          "catchment": 0.7,
-          "secondary": 0.7,
-          "transit": 1.0,
-          "retail": 0.43,
-          "food": 0.8,
-          "daytime": 1.0,
-          "sea": 0.0,
-          "comp_penalty": 0.15,
-          "cannib_penalty": 0.0
-        },
-        "pop_source": "hybrid",
-        "residents_500_kontur": null,
-        "residents_500_osm_raw": 5635
-      },
-      "scored_at": "2026-12-24T15:24:17.637149+00:00"
+      "scored_at": "2026-12-24T15:24:17.637149+00:00",
+      "compacted": true
     },
     "bazaraki_6929603": {
       "source": "bazaraki.com",
@@ -28251,6 +28224,44 @@
   },
   "pending_candidates": [
     {
+      "id": "6865616",
+      "title": "Office in limassol - ch6175",
+      "price": 2000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/c5/d4/c5d49dddb4dc155ffa7c74486f925609.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6865616_office-in-limassol-ch6175/",
+      "district_label": "Limassol — Limassol - Agios Nicolaos",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 100.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.69161926657766,
+      "lon": 33.06476118871651,
+      "geo_approx": true
+    },
+    {
+      "id": "6865617",
+      "title": "Office in katholik, limassol",
+      "price": 4000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/44/af/44af172283c0898e4c06ce3651f5111d.webp",
+      "date": "4 days ago",
+      "url": "https://www.bazaraki.com/adv/6865617_office-in-katholik-limassol/",
+      "district_label": "Limassol — Limassol - Katholiki",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 120.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.6903627,
+      "lon": 33.0320815,
+      "geo_approx": false
+    },
+    {
       "id": "6865248",
       "title": "Office in agia zoni, limassol",
       "price": 3500,
@@ -28447,82 +28458,50 @@
       "type": "Offices",
       "source": "bazaraki.com",
       "area": 185.0
-    },
-    {
-      "id": "6865616",
-      "title": "Office in limassol - ch6175",
-      "price": 2000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/c5/d4/c5d49dddb4dc155ffa7c74486f925609.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6865616_office-in-limassol-ch6175/",
-      "district_label": "Limassol — Limassol - Agios Nicolaos",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 100.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.69161926657766,
-      "lon": 33.06476118871651,
-      "geo_approx": true
-    },
-    {
-      "id": "6865617",
-      "title": "Office in katholik, limassol",
-      "price": 4000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/44/af/44af172283c0898e4c06ce3651f5111d.webp",
-      "date": "4 days ago",
-      "url": "https://www.bazaraki.com/adv/6865617_office-in-katholik-limassol/",
-      "district_label": "Limassol — Limassol - Katholiki",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 120.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.6903627,
-      "lon": 33.0320815,
-      "geo_approx": false
     }
   ],
-  "source_cooldown": {},
-  "last_sweep_health": {
-    "at": "2026-12-27T07:01:12.905464+00:00",
-    "by_source": {
-      "bazaraki": {
-        "cards": 541,
-        "parsed": 473
-      },
-      "zyprus": {
-        "cards": 29,
-        "parsed": 29
-      }
+  "source_cooldown": {
+    "bazaraki": {
+      "fails": 1,
+      "until": 0
     },
-    "down": []
+    "zyprus": {
+      "fails": 1,
+      "until": 0
+    }
+  },
+  "last_sweep_health": {
+    "at": "2026-12-27T15:54:31.534336+00:00",
+    "by_source": {},
+    "down": [
+      "bazaraki",
+      "zyprus"
+    ]
   },
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-27T14:54:09.524167+00:00",
+  "last_cycle_at": "2026-12-27T15:54:31.542819+00:00",
   "daily_stats": {
     "date": "2026-12-27",
-    "runs": 10,
+    "runs": 11,
     "sweep_last": 0,
     "new": 26,
-    "checked": 120,
+    "checked": 132,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-27T14:54:09.563302+00:00",
+    "at": "2026-12-27T15:54:31.572336+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
     "rejects": 0,
-    "sources_down": []
+    "sources_down": [
+      "bazaraki",
+      "zyprus"
+    ]
   },
   "sent_messages": {
     "86": {
@@ -28953,7 +28932,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-27T14:54:19.821276+00:00"
+    "updated_at": "2026-12-27T15:54:41.750665+00:00"
   },
   "canary": {
     "date": "2026-12-27",
