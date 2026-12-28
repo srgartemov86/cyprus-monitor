@@ -28993,6 +28993,25 @@
   },
   "pending_candidates": [
     {
+      "id": "6927420",
+      "title": "Office, standard office, limassol, agios nicolaos",
+      "price": 1900,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/a5/ee/a5ee0f29f9ddf932c68918dbc267b623.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6927420_office-standard-office-limassol-agios-nicolaos/",
+      "district_label": "Limassol — Limassol - Agios Nicolaos",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 105.0,
+      "postal_code": "3106",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.6884159,
+      "lon": 33.0564643,
+      "geo_approx": false
+    },
+    {
       "id": "6928028",
       "title": "Office in limassol mesa geitonia",
       "price": 2500,
@@ -29171,25 +29190,6 @@
       "lat": 34.6836090770671,
       "lon": 33.03435876334386,
       "geo_approx": false
-    },
-    {
-      "id": "6927420",
-      "title": "Office, standard office, limassol, agios nicolaos",
-      "price": 1900,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/a5/ee/a5ee0f29f9ddf932c68918dbc267b623.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6927420_office-standard-office-limassol-agios-nicolaos/",
-      "district_label": "Limassol — Limassol - Agios Nicolaos",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 105.0,
-      "postal_code": "3106",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.6884159,
-      "lon": 33.0564643,
-      "geo_approx": false
     }
   ],
   "source_cooldown": {},
@@ -29210,19 +29210,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T14:44:49.933602+00:00",
+  "last_cycle_at": "2026-12-28T14:46:58.415718+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 10,
+    "runs": 11,
     "sweep_last": 0,
     "new": 25,
-    "checked": 120,
+    "checked": 132,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T14:44:49.974481+00:00",
+    "at": "2026-12-28T14:46:58.483247+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29658,7 +29658,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T14:44:58.746234+00:00"
+    "updated_at": "2026-12-28T14:47:05.957035+00:00"
   },
   "canary": {
     "date": "2026-12-28",
