@@ -28993,6 +28993,19 @@
   },
   "pending_candidates": [
     {
+      "id": "6928896",
+      "title": "Seafront office on molos, limassol",
+      "price": 5000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/2e/5f/2e5f161b27ee24c07129d32c617ff924.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6928896_seafront-office-on-molos-limassol/",
+      "district_label": "Limassol — Limassol - Agia Napa",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 171.0
+    },
+    {
       "id": "6865221",
       "title": "Office , strovolos, nicosia",
       "price": 2100,
@@ -29177,19 +29190,6 @@
       "type": "Offices",
       "source": "bazaraki.com",
       "area": 90.0
-    },
-    {
-      "id": "6928896",
-      "title": "Seafront office on molos, limassol",
-      "price": 5000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/2e/5f/2e5f161b27ee24c07129d32c617ff924.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6928896_seafront-office-on-molos-limassol/",
-      "district_label": "Limassol — Limassol - Agia Napa",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 171.0
     }
   ],
   "source_cooldown": {},
@@ -29210,19 +29210,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T10:54:06.912364+00:00",
+  "last_cycle_at": "2026-12-28T11:54:21.901595+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 6,
+    "runs": 7,
     "sweep_last": 0,
     "new": 25,
-    "checked": 72,
+    "checked": 84,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T10:54:06.919583+00:00",
+    "at": "2026-12-28T11:54:21.988225+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29658,7 +29658,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T10:54:16.675947+00:00"
+    "updated_at": "2026-12-28T11:54:30.194917+00:00"
   },
   "canary": {
     "date": "2026-12-28",
