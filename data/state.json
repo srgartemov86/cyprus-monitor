@@ -28993,6 +28993,19 @@
   },
   "pending_candidates": [
     {
+      "id": "45259",
+      "url": "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol",
+      "title": "Shop 100 SQM For Rent",
+      "price": 2200,
+      "area": 100.0,
+      "type": "Shop",
+      "street": "",
+      "district_label": "Limassol — Limassol City Centre",
+      "municipality": "Limassol",
+      "source": "zyprus.com",
+      "date": ""
+    },
+    {
       "id": "6865248",
       "title": "Office in agia zoni, limassol",
       "price": 3500,
@@ -29177,19 +29190,6 @@
       "lat": 34.69458852138369,
       "lon": 33.05159573803967,
       "geo_approx": true
-    },
-    {
-      "id": "45259",
-      "url": "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol",
-      "title": "Shop 100 SQM For Rent",
-      "price": 2200,
-      "area": 100.0,
-      "type": "Shop",
-      "street": "",
-      "district_label": "Limassol — Limassol City Centre",
-      "municipality": "Limassol",
-      "source": "zyprus.com",
-      "date": ""
     }
   ],
   "source_cooldown": {},
@@ -29210,19 +29210,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T12:54:07.249301+00:00",
+  "last_cycle_at": "2026-12-28T13:54:03.729602+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 8,
+    "runs": 9,
     "sweep_last": 0,
     "new": 25,
-    "checked": 96,
+    "checked": 108,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T12:54:07.297803+00:00",
+    "at": "2026-12-28T13:54:03.741238+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29658,7 +29658,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T12:54:17.301006+00:00"
+    "updated_at": "2026-12-28T13:54:13.521791+00:00"
   },
   "canary": {
     "date": "2026-12-28",
