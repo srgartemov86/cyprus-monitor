@@ -28993,6 +28993,19 @@
   },
   "pending_candidates": [
     {
+      "id": "6928562",
+      "title": "Office in germasogeia, limassol",
+      "price": 6000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/08/1e/081e8c73b702e7a0d5ea03dd147735e1.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6928562_office-in-germasogeia-limassol/",
+      "district_label": "Limassol — Germasogeia",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 200.0
+    },
+    {
       "id": "6839285",
       "title": "Seaview office, limassol",
       "price": 4250,
@@ -29177,19 +29190,6 @@
       "type": "Offices",
       "source": "bazaraki.com",
       "area": 120.0
-    },
-    {
-      "id": "6928562",
-      "title": "Office in germasogeia, limassol",
-      "price": 6000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/08/1e/081e8c73b702e7a0d5ea03dd147735e1.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6928562_office-in-germasogeia-limassol/",
-      "district_label": "Limassol — Germasogeia",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 200.0
     }
   ],
   "source_cooldown": {},
@@ -29210,19 +29210,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T08:54:04.229981+00:00",
+  "last_cycle_at": "2026-12-28T09:54:26.507496+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 3,
+    "runs": 4,
     "sweep_last": 0,
     "new": 25,
-    "checked": 36,
+    "checked": 48,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T08:54:04.238696+00:00",
+    "at": "2026-12-28T09:54:26.556803+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29658,7 +29658,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T08:54:13.804984+00:00"
+    "updated_at": "2026-12-28T09:54:35.245992+00:00"
   },
   "canary": {
     "date": "2026-12-28",
