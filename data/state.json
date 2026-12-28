@@ -28993,6 +28993,25 @@
   },
   "pending_candidates": [
     {
+      "id": "6926443",
+      "title": "Medical office",
+      "price": 1900,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/40/68/40689d7d4808b08567523161e6644773.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6926443_medical-office/",
+      "district_label": "Limassol — Limassol - Agia Zoni",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 98.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.68520796999997,
+      "lon": 33.044207483635894,
+      "geo_approx": false
+    },
+    {
       "id": "6927134",
       "title": "Spacious ground floor commercial premises in katholiki, limassol",
       "price": 2000,
@@ -29171,39 +29190,20 @@
       "lat": 34.688448648160474,
       "lon": 33.00544869493162,
       "geo_approx": true
-    },
-    {
-      "id": "6926443",
-      "title": "Medical office",
-      "price": 1900,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/40/68/40689d7d4808b08567523161e6644773.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6926443_medical-office/",
-      "district_label": "Limassol — Limassol - Agia Zoni",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 98.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.68520796999997,
-      "lon": 33.044207483635894,
-      "geo_approx": false
     }
   ],
   "source_cooldown": {
     "bazaraki": {
-      "fails": 1,
+      "fails": 2,
       "until": 0
     },
     "zyprus": {
-      "fails": 1,
+      "fails": 2,
       "until": 0
     }
   },
   "last_sweep_health": {
-    "at": "2026-12-28T15:54:18.289985+00:00",
+    "at": "2026-12-28T16:54:15.835209+00:00",
     "by_source": {},
     "down": [
       "bazaraki",
@@ -29213,19 +29213,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T15:54:18.302011+00:00",
+  "last_cycle_at": "2026-12-28T16:54:15.847136+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 12,
+    "runs": 13,
     "sweep_last": 0,
     "new": 25,
-    "checked": 144,
+    "checked": 156,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T15:54:18.310369+00:00",
+    "at": "2026-12-28T16:54:15.886547+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29664,7 +29664,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T15:54:28.830343+00:00"
+    "updated_at": "2026-12-28T16:54:26.849311+00:00"
   },
   "canary": {
     "date": "2026-12-28",
@@ -29675,6 +29675,6 @@
       "zyprus_detail": "skip: no live listing"
     }
   },
-  "daily_digest_sent": "2026-12-27",
+  "daily_digest_sent": "2026-12-28",
   "version": 18
 }
