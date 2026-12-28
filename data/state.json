@@ -28993,6 +28993,19 @@
   },
   "pending_candidates": [
     {
+      "id": "6865248",
+      "title": "Office in agia zoni, limassol",
+      "price": 3500,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/a9/51/a951d3fc79aeaa3aebdc92d5d5707b8a.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6865248_office-in-agia-zoni-limassol/",
+      "district_label": "Limassol — Limassol - Agia Zoni",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 90.0
+    },
+    {
       "id": "6928896",
       "title": "Seafront office on molos, limassol",
       "price": 5000,
@@ -29177,19 +29190,6 @@
       "municipality": "Limassol",
       "source": "zyprus.com",
       "date": ""
-    },
-    {
-      "id": "6865248",
-      "title": "Office in agia zoni, limassol",
-      "price": 3500,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/a9/51/a951d3fc79aeaa3aebdc92d5d5707b8a.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6865248_office-in-agia-zoni-limassol/",
-      "district_label": "Limassol — Limassol - Agia Zoni",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 90.0
     }
   ],
   "source_cooldown": {},
@@ -29210,19 +29210,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T11:54:21.901595+00:00",
+  "last_cycle_at": "2026-12-28T12:54:07.249301+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 7,
+    "runs": 8,
     "sweep_last": 0,
     "new": 25,
-    "checked": 84,
+    "checked": 96,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T11:54:21.988225+00:00",
+    "at": "2026-12-28T12:54:07.297803+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29658,7 +29658,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T11:54:30.194917+00:00"
+    "updated_at": "2026-12-28T12:54:17.301006+00:00"
   },
   "canary": {
     "date": "2026-12-28",
