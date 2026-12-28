@@ -28993,6 +28993,19 @@
   },
   "pending_candidates": [
     {
+      "id": "6865221",
+      "title": "Office , strovolos, nicosia",
+      "price": 2100,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/ad/8d/ad8df21155361a7abc2f2d0ff39722a1.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6865221_office-strovolos-nicosia/",
+      "district_label": "Nicosia — Strovolos - Stavros",
+      "municipality": "Nicosia",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 196.0
+    },
+    {
       "id": "6928686",
       "title": "Office-workshop",
       "price": 1350,
@@ -29177,19 +29190,6 @@
       "type": "Offices",
       "source": "bazaraki.com",
       "area": 171.0
-    },
-    {
-      "id": "6865221",
-      "title": "Office , strovolos, nicosia",
-      "price": 2100,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/ad/8d/ad8df21155361a7abc2f2d0ff39722a1.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6865221_office-strovolos-nicosia/",
-      "district_label": "Nicosia — Strovolos - Stavros",
-      "municipality": "Nicosia",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 196.0
     }
   ],
   "source_cooldown": {},
@@ -29210,19 +29210,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T09:54:58.794746+00:00",
+  "last_cycle_at": "2026-12-28T10:54:06.912364+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 5,
+    "runs": 6,
     "sweep_last": 0,
     "new": 25,
-    "checked": 60,
+    "checked": 72,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T09:54:58.821231+00:00",
+    "at": "2026-12-28T10:54:06.919583+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -29658,7 +29658,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T09:55:07.485546+00:00"
+    "updated_at": "2026-12-28T10:54:16.675947+00:00"
   },
   "canary": {
     "date": "2026-12-28",
