@@ -28993,6 +28993,25 @@
   },
   "pending_candidates": [
     {
+      "id": "6927134",
+      "title": "Spacious ground floor commercial premises in katholiki, limassol",
+      "price": 2000,
+      "thumb": "https://cdn1.bazaraki.com/media/cache1/27/e7/27e7e2c2a7e63f28f04f34fee54213f0.webp",
+      "date": "5 days ago",
+      "url": "https://www.bazaraki.com/adv/6927134_spacious-ground-floor-commercial-premises-in-katholiki-limassol/",
+      "district_label": "Limassol — Limassol - Katholiki",
+      "municipality": "Limassol",
+      "type": "Offices",
+      "source": "bazaraki.com",
+      "area": 100.0,
+      "postal_code": "",
+      "is_closed": false,
+      "street": "",
+      "lat": 34.6836090770671,
+      "lon": 33.03435876334386,
+      "geo_approx": false
+    },
+    {
       "id": "6927420",
       "title": "Office, standard office, limassol, agios nicolaos",
       "price": 1900,
@@ -29171,63 +29190,50 @@
       "lat": 34.68520796999997,
       "lon": 33.044207483635894,
       "geo_approx": false
-    },
-    {
-      "id": "6927134",
-      "title": "Spacious ground floor commercial premises in katholiki, limassol",
-      "price": 2000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/27/e7/27e7e2c2a7e63f28f04f34fee54213f0.webp",
-      "date": "5 days ago",
-      "url": "https://www.bazaraki.com/adv/6927134_spacious-ground-floor-commercial-premises-in-katholiki-limassol/",
-      "district_label": "Limassol — Limassol - Katholiki",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 100.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.6836090770671,
-      "lon": 33.03435876334386,
-      "geo_approx": false
     }
   ],
-  "source_cooldown": {},
-  "last_sweep_health": {
-    "at": "2026-12-28T07:01:09.515409+00:00",
-    "by_source": {
-      "bazaraki": {
-        "cards": 542,
-        "parsed": 496
-      },
-      "zyprus": {
-        "cards": 29,
-        "parsed": 29
-      }
+  "source_cooldown": {
+    "bazaraki": {
+      "fails": 1,
+      "until": 0
     },
-    "down": []
+    "zyprus": {
+      "fails": 1,
+      "until": 0
+    }
+  },
+  "last_sweep_health": {
+    "at": "2026-12-28T15:54:18.289985+00:00",
+    "by_source": {},
+    "down": [
+      "bazaraki",
+      "zyprus"
+    ]
   },
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-28T14:46:58.415718+00:00",
+  "last_cycle_at": "2026-12-28T15:54:18.302011+00:00",
   "daily_stats": {
     "date": "2026-12-28",
-    "runs": 11,
+    "runs": 12,
     "sweep_last": 0,
     "new": 25,
-    "checked": 132,
+    "checked": 144,
     "rejects": 12,
     "passes": 0,
     "duplicates": 0
   },
   "last_cycle_stats": {
-    "at": "2026-12-28T14:46:58.483247+00:00",
+    "at": "2026-12-28T15:54:18.310369+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
     "rejects": 0,
-    "sources_down": []
+    "sources_down": [
+      "bazaraki",
+      "zyprus"
+    ]
   },
   "sent_messages": {
     "86": {
@@ -29658,7 +29664,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-28T14:47:05.957035+00:00"
+    "updated_at": "2026-12-28T15:54:28.830343+00:00"
   },
   "canary": {
     "date": "2026-12-28",
