@@ -13922,7 +13922,8 @@
         }
       ],
       "alt_urls": [
-        "https://www.bazaraki.com/adv/6822145_commercial-space-for-rent-in-limassol-old-town/"
+        "https://www.bazaraki.com/adv/6822145_commercial-space-for-rent-in-limassol-old-town/",
+        "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol"
       ]
     },
     "bazaraki_6005628": {
@@ -31843,67 +31844,243 @@
         "type=offices",
         "price_per_m2=8.6"
       ]
+    },
+    "bazaraki_6941495": {
+      "source": "bazaraki.com",
+      "id": "6941495",
+      "url": "https://www.bazaraki.com/adv/6941495_office-in-apostolos-andreas/",
+      "title": "Office in apostolos andreas",
+      "area_m2": 150.0,
+      "price_eur": 4500,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Apostolos Andreas)",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-31T07:54:02.756820+00:00",
+      "last_seen_at": "2026-12-31T07:54:02.756835+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.67729030505832,
+      "geo_lon": 33.02059849357755,
+      "geo_source": "detail_approx",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/a1/a1/a1a1ab673f67a9d49072041c9390da8a.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/a1/a1/a1a1ab673f67a9d49072041c9390da8a.webp",
+        "https://cdn1.bazaraki.com/media/cache1/70/38/70382cc63f5ece8f2d84055deedc5f9c.webp",
+        "https://cdn1.bazaraki.com/media/cache1/7d/4d/7d4d80441017b297e252c6492461ab6c.webp",
+        "https://cdn1.bazaraki.com/media/cache1/2f/57/2f57d7a3d4eb439d2d19a368bd4031e3.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f9/42/f942c73bd287b2b35694011144aa66f6.webp",
+        "https://cdn1.bazaraki.com/media/cache1/18/1e/181e03ebc5731bb2e6518531132ea93f.webp"
+      ],
+      "rejected": true,
+      "score": 26,
+      "score_data": {
+        "score": 26,
+        "formula": "cy-v1",
+        "residents_500": 2270,
+        "residents_1000": 13127,
+        "transit_300": 3,
+        "shops_300": 5,
+        "food_400": 2,
+        "offices_500": 0,
+        "edu_500": 4,
+        "competitors_200": 0,
+        "sea_500": false,
+        "nearest_dodo_km": 1.06,
+        "breakdown": {
+          "catchment": 0.28,
+          "secondary": 0.44,
+          "transit": 0.5,
+          "retail": 0.17,
+          "food": 0.1,
+          "daytime": 0.4,
+          "sea": 0.0,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 2270
+      },
+      "scored_at": "2026-12-31T07:54:23.694268+00:00"
+    },
+    "zyprus_45259": {
+      "source": "zyprus.com",
+      "id": "45259",
+      "url": "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol",
+      "title": "Shop 100 SQM For Rent in Limassol City Centre, Limassol",
+      "area_m2": 100.0,
+      "price_eur": 2200,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Limassol City Centre)",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-31T07:54:09.443959+00:00",
+      "last_seen_at": "2026-12-31T07:54:09.443975+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "duplicate_of:bazaraki_6818507",
+        "uncertain_floor"
+      ],
+      "description": "This shop is available for rent in the historical centre. fully renovated with LED lighting Video intercom concrete flooring toilet and kitchen. Fully air conditioned/inverters Contact us now for a viewing",
+      "geo_lat": 34.679923,
+      "geo_lon": 33.045981,
+      "geo_source": "detail",
+      "published_at": "2026-11-23T15:35:46+02:00",
+      "photo_url": "https://www.zyprus.com/sites/default/files/styles/scale_width_md_watermark/public/shop-100-sqm-rent-limassol-city-centre-limassol-45259-966035.jpg?itok=JF_dw-sr",
+      "photo_urls": [
+        "https://www.zyprus.com/sites/default/files/styles/scale_width_md_watermark/public/shop-100-sqm-rent-limassol-city-centre-limassol-45259-966035.jpg?itok=JF_dw-sr",
+        "https://www.zyprus.com/sites/default/files/styles/scale_width_md_watermark/public/shop-100-sqm-rent-limassol-city-centre-limassol-45259-966036.jpeg?itok=dS0PNp23",
+        "https://www.zyprus.com/sites/default/files/styles/scale_width_md_watermark/public/shop-100-sqm-rent-limassol-city-centre-limassol-45259-966037.jpeg?itok=xIH6mXlA"
+      ],
+      "rejected": true,
+      "duplicate_of": "bazaraki_6818507"
+    },
+    "bazaraki_6928562": {
+      "source": "bazaraki.com",
+      "id": "6928562",
+      "url": "https://www.bazaraki.com/adv/6928562_office-in-germasogeia-limassol/",
+      "title": "Office in germasogeia, limassol",
+      "area_m2": 200.0,
+      "price_eur": 6000,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Germasogeia)",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-31T07:54:16.040848+00:00",
+      "last_seen_at": "2026-12-31T07:54:16.040851+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.70600967684898,
+      "geo_lon": 33.08496005758299,
+      "geo_source": "detail",
+      "published_at": "2026-12-24T07:54:16.040741+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/65/d1/65d1e22dbbdafde14b6435097ee8020b.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/65/d1/65d1e22dbbdafde14b6435097ee8020b.webp",
+        "https://cdn1.bazaraki.com/media/cache1/fb/31/fb31e3cb08be2dfbd8001017b76f60d1.webp",
+        "https://cdn1.bazaraki.com/media/cache1/1b/97/1b97da96014a79913fc14b43ac630350.webp",
+        "https://cdn1.bazaraki.com/media/cache1/4e/56/4e567a1b28b0740e907fd0c1f04ecbf4.webp",
+        "https://cdn1.bazaraki.com/media/cache1/b7/bb/b7bb450a576ff104edf125fb22cc8da1.webp",
+        "https://cdn1.bazaraki.com/media/cache1/1f/63/1f6352a37f497a5380ad64b22d058e7f.webp",
+        "https://cdn1.bazaraki.com/media/cache1/4c/75/4c752abb9cacc36b9d31d7a0bdbdc3f2.webp",
+        "https://cdn1.bazaraki.com/media/cache1/fd/07/fd0709f984fe6edccbc59207d3cba4ba.webp",
+        "https://cdn1.bazaraki.com/media/cache1/51/85/5185e0cfa9488cfb53c4d26fffc6403f.webp",
+        "https://cdn1.bazaraki.com/media/cache1/2a/93/2a93047b33096b7f2d94aaccac13cb25.webp"
+      ],
+      "rejected": true,
+      "score": 40,
+      "score_data": {
+        "score": 40,
+        "formula": "cy-v1",
+        "residents_500": 3200,
+        "residents_1000": 11576,
+        "transit_300": 4,
+        "shops_300": 25,
+        "food_400": 6,
+        "offices_500": 4,
+        "edu_500": 0,
+        "competitors_200": 2,
+        "sea_500": false,
+        "nearest_dodo_km": 3.27,
+        "breakdown": {
+          "catchment": 0.4,
+          "secondary": 0.39,
+          "transit": 0.67,
+          "retail": 0.83,
+          "food": 0.3,
+          "daytime": 0.1,
+          "sea": 0.0,
+          "comp_penalty": 0.1,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 3200
+      },
+      "scored_at": "2026-12-31T07:54:24.948965+00:00"
+    },
+    "bazaraki_6839285": {
+      "source": "bazaraki.com",
+      "id": "6839285",
+      "url": "https://www.bazaraki.com/adv/6839285_office-in-historical-center-limassol/",
+      "title": "Seaview office, limassol",
+      "area_m2": 165.0,
+      "price_eur": 4250,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Historical Center)",
+      "subdistrict": null,
+      "first_seen_at": "2026-12-31T07:54:22.108766+00:00",
+      "last_seen_at": "2026-12-31T07:54:22.108769+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.6772968,
+      "geo_lon": 33.0496687,
+      "geo_source": "detail",
+      "published_at": "2026-12-24T07:54:22.108656+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/d6/47/d647e99017c31536f64612851b3a2db1.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/d6/47/d647e99017c31536f64612851b3a2db1.webp",
+        "https://cdn1.bazaraki.com/media/cache1/02/f2/02f2eaa17a1689fa779db3bd86b17040.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f4/e2/f4e2cc812bf243c32b62dcf526ff42d3.webp",
+        "https://cdn1.bazaraki.com/media/cache1/67/db/67db950eb8cf57af42be70dd6a4a5fe8.webp",
+        "https://cdn1.bazaraki.com/media/cache1/37/77/37777630d095ee81b6b19abc10da7a61.webp",
+        "https://cdn1.bazaraki.com/media/cache1/79/11/7911ecb4573b2d7be6b9d5c7232c15c7.webp",
+        "https://cdn1.bazaraki.com/media/cache1/fd/e2/fde258994dc0727ae0393555aed17af3.webp",
+        "https://cdn1.bazaraki.com/media/cache1/6e/5f/6e5fdd0cf3169e66bd93b0d360bcc777.webp",
+        "https://cdn1.bazaraki.com/media/cache1/2a/a7/2aa765b26b3ffd59ccbc19a275978180.webp"
+      ],
+      "rejected": true,
+      "score": 71,
+      "score_data": {
+        "score": 71,
+        "formula": "cy-v1",
+        "residents_500": 5017,
+        "residents_1000": 16873,
+        "transit_300": 4,
+        "shops_300": 32,
+        "food_400": 32,
+        "offices_500": 16,
+        "edu_500": 1,
+        "competitors_200": 15,
+        "sea_500": true,
+        "nearest_dodo_km": 1.28,
+        "breakdown": {
+          "catchment": 0.63,
+          "secondary": 0.56,
+          "transit": 0.67,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 0.5,
+          "sea": 1.0,
+          "comp_penalty": 0.75,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 5017
+      },
+      "scored_at": "2026-12-31T07:54:26.564837+00:00"
     }
   },
   "pending_candidates": [
-    {
-      "id": "6941495",
-      "title": "Office in apostolos andreas",
-      "price": 4500,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/06/ef/06ef5719e41f882bfe99d8be2cfe6bdb.webp",
-      "date": "Yesterday",
-      "url": "https://www.bazaraki.com/adv/6941495_office-in-apostolos-andreas/",
-      "district_label": "Limassol — Limassol - Apostolos Andreas",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 150.0,
-      "postal_code": "",
-      "is_closed": false,
-      "street": "",
-      "lat": 34.67729030505832,
-      "lon": 33.02059849357755,
-      "geo_approx": true
-    },
-    {
-      "id": "45259",
-      "url": "https://www.zyprus.com/property/45259/bedrooms-shop-in-limassol-city-centre-limassol",
-      "title": "Shop 100 SQM For Rent",
-      "price": 2200,
-      "area": 100.0,
-      "type": "Shop",
-      "street": "",
-      "district_label": "Limassol — Limassol City Centre",
-      "municipality": "Limassol",
-      "source": "zyprus.com",
-      "date": ""
-    },
-    {
-      "id": "6928562",
-      "title": "Office in germasogeia, limassol",
-      "price": 6000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/08/1e/081e8c73b702e7a0d5ea03dd147735e1.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6928562_office-in-germasogeia-limassol/",
-      "district_label": "Limassol — Germasogeia",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 200.0
-    },
-    {
-      "id": "6839285",
-      "title": "Seaview office, limassol",
-      "price": 4250,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/7a/33/7a33498d3e6d893bee464b7cc7b45d43.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6839285_office-in-historical-center-limassol/",
-      "district_label": "Limassol — Historical Center",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 165.0
-    },
     {
       "id": "6928450",
       "title": "Office, limassol, agios nektarios",
@@ -32001,23 +32178,23 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-31T07:01:06.444933+00:00",
+  "last_cycle_at": "2026-12-31T07:54:26.564858+00:00",
   "daily_stats": {
     "date": "2026-12-31",
-    "runs": 1,
-    "sweep_last": 577,
+    "runs": 2,
+    "sweep_last": 0,
     "new": 14,
-    "checked": 12,
-    "rejects": 11,
+    "checked": 22,
+    "rejects": 14,
     "passes": 1,
-    "duplicates": 0
+    "duplicates": 1
   },
   "last_cycle_stats": {
-    "at": "2026-12-31T07:01:06.451975+00:00",
-    "sweep_raw": 577,
-    "new": 14,
-    "passes": 1,
-    "rejects": 11,
+    "at": "2026-12-31T07:54:26.782730+00:00",
+    "sweep_raw": 0,
+    "new": 0,
+    "passes": 0,
+    "rejects": 3,
     "sources_down": []
   },
   "sent_messages": {
@@ -32469,7 +32646,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-31T07:09:58.578756+00:00"
+    "updated_at": "2026-12-31T07:54:41.493001+00:00"
   },
   "canary": {
     "date": "2026-12-31",
