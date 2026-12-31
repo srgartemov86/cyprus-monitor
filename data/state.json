@@ -32178,19 +32178,19 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2026-12-31T08:54:05.191102+00:00",
+  "last_cycle_at": "2026-12-31T09:54:02.028784+00:00",
   "daily_stats": {
     "date": "2026-12-31",
-    "runs": 3,
+    "runs": 4,
     "sweep_last": 0,
     "new": 14,
-    "checked": 28,
+    "checked": 34,
     "rejects": 14,
     "passes": 1,
     "duplicates": 1
   },
   "last_cycle_stats": {
-    "at": "2026-12-31T08:54:05.206711+00:00",
+    "at": "2026-12-31T09:54:02.044510+00:00",
     "sweep_raw": 0,
     "new": 0,
     "passes": 0,
@@ -32646,7 +32646,7 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2026-12-31T08:54:16.158533+00:00"
+    "updated_at": "2026-12-31T09:54:10.357652+00:00"
   },
   "canary": {
     "date": "2026-12-31",
