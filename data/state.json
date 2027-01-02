@@ -12,7 +12,7 @@
       "district": "Larnaca (Larnaka - Finikoudes)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T10:46:33.112819+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180013+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216011+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -153,7 +153,7 @@
       "district": "Paphos (Agios Pavlos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T10:48:21.499113+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179978+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215958+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -291,7 +291,7 @@
       "district": "Larnaca (Larnaka - Skala)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T13:57:55.762885+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180035+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216045+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -357,7 +357,7 @@
       "district": "Nicosia (Egkomi - Makedonitissa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T10:51:31.899444+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180022+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216024+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -444,7 +444,7 @@
       "address": "",
       "district": "Nicosia (Palouriotissa)",
       "first_seen_at": "2026-10-17T10:51:31.902160+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346987+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497824+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -486,7 +486,7 @@
       "address": "",
       "district": "Larnaca (Oroklini)",
       "first_seen_at": "2026-10-17T10:51:31.903236+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347066+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497637+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -617,7 +617,7 @@
       "district": "Limassol (Polemidia - Makarios III)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:26:59.239350+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180011+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216007+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -652,7 +652,7 @@
       "district": "Limassol (Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:00:37.773904+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180030+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216037+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -793,7 +793,7 @@
       "district": "Limassol (Omonia)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:02:11.083330+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180028+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216034+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -828,7 +828,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:02:27.437861+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179906+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215859+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -898,7 +898,7 @@
       "district": "Nicosia (Egkomi)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:03:54.277892+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179908+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215863+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1030,7 +1030,7 @@
       "district": "Larnaca",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:27:33.963117+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180026+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216031+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1103,7 +1103,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:28:18.736115+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179923+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215884+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1176,7 +1176,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:28:22.835596+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179925+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215887+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1321,7 +1321,7 @@
       "district": "Nicosia (Agios Dometios - Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:29:59.123489+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179928+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215891+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1422,7 +1422,7 @@
       "district": "Limassol (Chalkoutsa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:30:36.139414+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179942+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215902+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1491,7 +1491,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T14:31:32.520562+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179951+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215914+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -1539,7 +1539,7 @@
       "district": "Limassol (Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:48:26.323707+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180004+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215996+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1608,7 +1608,7 @@
       "district": "Nicosia (Lykabittos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:34:25.153275+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179956+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215923+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1681,7 +1681,7 @@
       "district": "Nicosia (Lykabittos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:35:12.861528+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179957+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215926+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -1738,7 +1738,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:35:12.862784+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179975+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215953+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1883,7 +1883,7 @@
       "district": "Nicosia (Strovolos - Chryseleousa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:37:00.029719+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179980+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215961+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -1953,7 +1953,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:38:20.166345+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179984+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215968+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -2050,7 +2050,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T17:48:55.946884+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180073+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216095+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -2164,7 +2164,7 @@
       "address": "",
       "district": "Limassol (Kato Polemidia)",
       "first_seen_at": "2026-10-17T17:49:37.626242+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347247+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498087+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -2186,7 +2186,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-10-17T18:05:22.955535+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180081+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216108+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -2234,7 +2234,7 @@
       "address": "",
       "district": "Limassol (Apostolos Andreas)",
       "first_seen_at": "2026-10-17T18:19:55.787546+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347160+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497983+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -2255,7 +2255,7 @@
       "address": "",
       "district": "Unknown",
       "first_seen_at": "2026-10-17T18:19:55.827225+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348273+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.500880+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -2274,7 +2274,7 @@
       "address": "Agios Nikolaos",
       "district": "Unknown",
       "first_seen_at": "2026-10-17T18:19:55.864292+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348287+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.500902+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -2295,7 +2295,7 @@
       "district": "Limassol (Limassol City Centre)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T10:44:34.998365+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180457+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216781+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -2399,7 +2399,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T11:10:31.060270+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180020+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216021+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -2466,7 +2466,7 @@
       "district": "Nicosia (Trypiotis)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T11:11:53.023735+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179917+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215875+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -2534,7 +2534,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T11:12:09.792603+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179954+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215920+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -2605,7 +2605,7 @@
       "district": "Larnaca (Larnaka - Agioi Anargyroi II)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T11:12:48.020118+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346972+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497803+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -2638,7 +2638,7 @@
       "district": "Nicosia (Trypiotis)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T12:00:58.582430+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179948+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215910+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -2674,7 +2674,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-10-18T11:13:59.247463+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179961+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215933+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -2745,7 +2745,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-10-21T07:58:57.006395+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179986+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215971+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -2806,7 +2806,7 @@
       "address": "",
       "district": "Nicosia (Lykabittos)",
       "first_seen_at": "2026-10-21T09:59:38.544154+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346958+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497782+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -2919,7 +2919,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T07:53:12.489954+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180085+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216060+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -2993,7 +2993,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T05:56:26.677567+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180055+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216066+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -3085,7 +3085,7 @@
       "district": "Nicosia (Egkomi)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T07:57:41.697456+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180097+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216129+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -3323,7 +3323,7 @@
       "address": "",
       "district": "Paphos (Anavargos)",
       "first_seen_at": "2026-10-24T05:57:04.761510+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347110+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497936+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -3364,7 +3364,7 @@
       "address": "",
       "district": "Limassol (Mesa Geitonia)",
       "first_seen_at": "2026-10-24T05:57:07.096501+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347204+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498026+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -3384,7 +3384,7 @@
       "address": "",
       "district": "Nicosia (Palouriotissa)",
       "first_seen_at": "2026-10-24T05:57:08.514112+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347231+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498066+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -3405,7 +3405,7 @@
       "address": "",
       "district": "Nicosia (Kaimakli)",
       "first_seen_at": "2026-10-24T05:57:09.623133+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347217+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498045+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -3888,7 +3888,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T06:58:07.536788+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180114+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216154+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4242,7 +4242,7 @@
       "district": "Limassol (Agios Ioannis Lemesou)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T07:57:54.816070+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180151+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216196+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4412,7 +4412,7 @@
       "district": "Nicosia (Strovolos - Acropolis)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T08:58:00.683903+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180163+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216216+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4441,7 +4441,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T08:58:02.163374+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180165+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216219+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4470,7 +4470,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T08:58:04.552946+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180167+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216222+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4498,7 +4498,7 @@
       "district": "Nicosia (Strovolos - Agios Vasileios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T08:58:06.714244+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180169+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216225+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4526,7 +4526,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T08:58:07.842450+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180170+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216227+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -4998,7 +4998,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T10:59:07.947009+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180246+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216429+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -5615,7 +5615,7 @@
       "district": "Nicosia (Aglantzia)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T14:21:45.658374+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180379+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216688+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -5644,7 +5644,7 @@
       "district": "Larnaca (Larnaka - Agios Nikolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-24T14:21:47.567156+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180398+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216724+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -6433,7 +6433,7 @@
       "address": "",
       "district": "Limassol (Historical Center)",
       "first_seen_at": "2026-10-25T07:06:19.725810+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348066+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498402+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -6863,7 +6863,7 @@
       "district": "Nicosia (Pano Deftera)",
       "subdistrict": null,
       "first_seen_at": "2026-10-25T10:39:48.996255+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180288+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216511+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -7202,7 +7202,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-25T14:48:43.215043+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180365+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216665+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -7415,7 +7415,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T08:55:33.469263+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180153+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216199+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -7648,7 +7648,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T08:57:05.834202+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180377+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216685+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -7705,7 +7705,7 @@
       "district": "Limassol (Agios Ioannis)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T08:57:08.138946+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180129+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216178+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -8213,7 +8213,7 @@
       "district": "Limassol (Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T10:00:17.260703+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180032+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216040+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -8356,7 +8356,7 @@
       "district": "Larnaca (Larnaka - Finikoudes)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T10:56:25.757380+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180181+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216292+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -9038,7 +9038,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T12:56:30.598211+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180006+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215999+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -9526,7 +9526,7 @@
       "district": "Limassol (Agios Georgios Lemesou)",
       "subdistrict": null,
       "first_seen_at": "2026-10-26T13:56:24.869263+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180198+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216347+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -9668,7 +9668,7 @@
       "district": "Limassol (Limassol Marina)",
       "subdistrict": null,
       "first_seen_at": "2026-10-27T06:55:49.590867+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180120+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216165+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -9753,7 +9753,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-27T06:55:49.595562+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180211+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216366+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -10129,7 +10129,7 @@
       "district": "Larnaca (Larnaka - Agios Nikolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-27T08:55:27.830632+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180391+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216712+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11583,7 +11583,7 @@
       "district": "Limassol (Kapsalos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-28T16:56:00.846619+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180423+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216766+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11631,7 +11631,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T06:58:01.923010+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180254+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216443+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11689,7 +11689,7 @@
       "district": "Limassol (Agia Fyla)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T06:58:01.924664+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180414+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216751+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11717,7 +11717,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T06:58:01.925381+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180413+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216748+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11746,7 +11746,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T06:58:01.926136+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180418+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216758+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11846,7 +11846,7 @@
       "district": "Limassol (Germasogeia)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T06:58:46.104314+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180420+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216761+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11936,7 +11936,7 @@
       "district": "Limassol (Chalkoutsa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T07:56:03.289244+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180251+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216438+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11964,7 +11964,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T07:56:03.290795+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180403+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216732+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -11991,7 +11991,7 @@
       "address": "",
       "district": "Limassol (Historical Center)",
       "first_seen_at": "2026-10-29T07:56:03.292539+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348126+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.500849+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -12285,7 +12285,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T15:57:33.286795+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180317+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216561+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -12322,7 +12322,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T16:56:40.433425+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180386+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216703+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12351,7 +12351,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-10-29T16:56:40.434326+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180392+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216715+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12380,7 +12380,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T06:57:46.584630+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180191+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216319+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12464,7 +12464,7 @@
       "district": "Nicosia (Strovolos - Acropolis)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T06:57:46.587717+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180384+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216699+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12518,7 +12518,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T06:57:46.589583+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180390+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216709+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12546,7 +12546,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T07:56:25.341501+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180358+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216652+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12632,7 +12632,7 @@
       "district": "Larnaca (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T10:56:55.956502+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180367+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216667+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -12661,7 +12661,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T10:56:55.959540+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180373+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216679+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -12811,7 +12811,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T13:58:13.282873+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179982+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215965+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -12885,7 +12885,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T13:59:00.852371+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179944+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215905+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -12960,7 +12960,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T14:03:04.972704+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180354+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216644+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13074,7 +13074,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T15:00:17.227500+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180355+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216647+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13132,7 +13132,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T16:55:39.014437+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180349+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216634+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13159,7 +13159,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T16:55:39.014894+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180352+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216641+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13186,7 +13186,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T16:55:39.015492+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180360+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216655+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13213,7 +13213,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-10-30T16:55:39.015935+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180361+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216657+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13239,7 +13239,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-10-31T06:57:25.091761+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180346+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216631+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13267,7 +13267,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-10-31T06:57:25.093410+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180344+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216628+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13296,7 +13296,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-10-31T06:57:25.094573+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180350+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216637+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13324,7 +13324,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-10-31T10:55:46.553360+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180315+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216558+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13429,7 +13429,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-10-31T20:16:10.540309+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180299+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216531+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13458,7 +13458,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T06:56:54.545648+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180294+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216523+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13486,7 +13486,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T06:56:54.547483+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180296+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216525+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13544,7 +13544,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T07:55:53.926844+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180286+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216506+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13599,7 +13599,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T11:56:44.287303+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179892+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215833+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -13660,7 +13660,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T13:57:05.813395+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180280+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216495+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13717,7 +13717,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T13:57:05.815687+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180282+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216498+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13773,7 +13773,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-11-01T16:56:00.505188+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180275+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216486+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -13857,7 +13857,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T07:56:44.659013+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180046+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216057+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -13938,7 +13938,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T07:57:18.660528+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180241+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216423+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14148,7 +14148,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T10:57:43.861815+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180231+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216404+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14174,7 +14174,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T10:57:43.863873+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180243+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216426+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14202,7 +14202,7 @@
       "district": "Larnaca (Larnaka - Chrysopolitissa)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T10:57:43.864804+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180236+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216414+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14289,7 +14289,7 @@
       "district": "Larnaca (Aradippou - Apostolos Loukas)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T13:48:27.039367+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180214+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216373+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14318,7 +14318,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T13:48:27.041297+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180233+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216408+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -14479,7 +14479,7 @@
       "address": "",
       "district": "Limassol (Mesa Geitonia)",
       "first_seen_at": "2026-11-02T16:55:57.325156+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347977+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498284+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -14501,7 +14501,7 @@
       "district": "Nicosia (Trypiotis)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T22:53:28.368820+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179915+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215872+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14528,7 +14528,7 @@
       "district": "Limassol (Kapsalos)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T22:53:28.371136+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180202+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216357+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14557,7 +14557,7 @@
       "district": "Paphos (Anavargos)",
       "subdistrict": null,
       "first_seen_at": "2026-11-02T22:53:28.372328+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180357+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216649+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -14628,7 +14628,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T06:56:13.978200+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180118+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216162+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14779,7 +14779,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T10:56:47.554533+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180333+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216593+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -14806,7 +14806,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T10:56:47.554845+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180194+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216326+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15139,7 +15139,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T16:57:04.263877+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180188+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216310+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15168,7 +15168,7 @@
       "district": "Limassol (Agios Athanasios)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T16:57:04.264571+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180184+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216298+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15223,7 +15223,7 @@
       "address": "",
       "district": "Paphos (Anavargos)",
       "first_seen_at": "2026-11-03T16:57:04.266131+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346879+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497673+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -15246,7 +15246,7 @@
       "district": "Larnaca (Skarinou)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T20:17:46.288259+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180041+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216053+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15273,7 +15273,7 @@
       "district": "Larnaca (Aradippou - Apostolos Loukas)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T20:17:46.289553+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180175+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216272+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15330,7 +15330,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T20:17:46.291253+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180186+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216304+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15388,7 +15388,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-11-03T20:17:46.292805+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180190+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216316+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15467,13 +15467,13 @@
       "url": "https://www.bazaraki.com/adv/6766675_mix-use-house-office-with-private-courtyard-in-the-heart-of-the-city/",
       "title": "Mix use house/office with private courtyard in the heart of the city",
       "area_m2": 139.0,
-      "price_eur": 4000,
+      "price_eur": 3500,
       "floor": null,
       "address": "",
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-11-04T10:55:34.754616+00:00",
-      "last_seen_at": "2027-01-01T07:02:28.204781+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216246+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -15535,7 +15535,14 @@
       "staged_at": "2026-11-04T10:59:26.290373+00:00",
       "sheet_link": "https://docs.google.com/spreadsheets/d/1PNXJg4aT5jeWYz9sqlQmE6yoz-Lvf6D8PgJFusPZCYE/edit#gid=498788918&rangeid=1649033277",
       "telegram_message_id": 252,
-      "sent_at": "2026-11-04T10:59:41.720562+00:00"
+      "sent_at": "2026-11-04T10:59:41.720562+00:00",
+      "price_history": [
+        {
+          "at": "2027-01-02T07:01:09.218704+00:00",
+          "old": 4000,
+          "new": 3500
+        }
+      ]
     },
     "bazaraki_6463892": {
       "source": "bazaraki.com",
@@ -15549,7 +15556,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-11-04T14:34:46.536226+00:00",
-      "last_seen_at": "2026-11-04T14:34:46.536232+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216249+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15634,7 +15641,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-11-04T14:34:46.538314+00:00",
-      "last_seen_at": "2026-11-04T14:34:46.538316+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216256+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15663,7 +15670,7 @@
       "district": "Limassol (Omonia)",
       "subdistrict": null,
       "first_seen_at": "2026-11-04T16:54:42.855746+00:00",
-      "last_seen_at": "2026-11-04T16:54:42.855751+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216260+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -15692,7 +15699,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-11-04T20:32:26.773652+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179904+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215856+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -15826,7 +15833,7 @@
       "district": "Larnaca (Larnaka - Finikoudes)",
       "subdistrict": null,
       "first_seen_at": "2026-11-05T06:57:48.836835+00:00",
-      "last_seen_at": "2026-11-22T20:28:19.963588+00:00",
+      "last_seen_at": "2027-01-02T07:01:58.980162+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -15958,7 +15965,7 @@
       "address": "",
       "district": "Nicosia (Strovolos - Stavros)",
       "first_seen_at": "2026-11-05T07:04:26.873857+00:00",
-      "last_seen_at": "2026-11-13T15:59:33.845173+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498158+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -16612,7 +16619,7 @@
       "district": "Limassol (Omonia)",
       "subdistrict": null,
       "first_seen_at": "2026-11-06T07:01:31.432018+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180096+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216126+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -17868,7 +17875,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-11-07T07:55:53.032285+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180208+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216363+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -18280,7 +18287,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-11-08T11:56:55.442135+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180375+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216683+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -19499,7 +19506,7 @@
       "address": "",
       "district": "Larnaca (Larnaka - Agioi Anargyroi I)",
       "first_seen_at": "2026-11-10T09:55:49.721945+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347031+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497887+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -19933,7 +19940,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-11-11T09:56:12.370178+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180336+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216600+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -21340,7 +21347,7 @@
       "district": "Paphos (Kato Paphos)",
       "subdistrict": null,
       "first_seen_at": "2026-11-13T16:56:56.028109+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179900+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215844+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -21408,7 +21415,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-11-13T16:57:39.647487+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180201+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216354+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -21962,7 +21969,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-11-16T23:30:30.266547+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180397+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216722+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -22087,7 +22094,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-11-17T07:55:53.429798+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180145+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216187+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -22398,7 +22405,7 @@
       "district": "Nicosia (Egkomi)",
       "subdistrict": null,
       "first_seen_at": "2026-11-17T23:09:41.484293+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179995+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215983+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -22469,7 +22476,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-11-17T23:10:22.105243+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180071+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216092+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -22495,7 +22502,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-11-17T23:10:22.106688+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180069+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216089+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -23275,7 +23282,7 @@
       "address": "",
       "district": "Larnaca (Livadia Larnakas)",
       "first_seen_at": "2026-11-19T22:27:03.332207+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180335+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216597+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -23587,7 +23594,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-11-21T13:41:37.038123+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180405+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216734+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -23644,7 +23651,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2026-11-21T20:40:00.073183+00:00",
-      "last_seen_at": "2026-11-21T20:40:00.073186+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216235+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -23809,7 +23816,7 @@
       "district": "Larnaca (Larnaka - Finikoudes)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:39.312007+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179959+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215929+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [],
@@ -23881,7 +23888,7 @@
       "district": "Nicosia (Strovolos - Chryseleousa)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:48.820608+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179963+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215936+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -23921,7 +23928,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:48.821667+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179965+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215939+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -23961,7 +23968,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:48.822350+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179968+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215942+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -23998,7 +24005,7 @@
       "district": "Larnaca (Dekeleia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:48.823622+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179970+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215946+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -24032,7 +24039,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:21:50.165281+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180007+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216002+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -24105,7 +24112,7 @@
       "district": "Limassol (Petrou Kai Pavlou)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:22:32.676465+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180024+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216028+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -24178,7 +24185,7 @@
       "district": "Larnaca (Larnaka - Skala)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:22:35.493170+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180038+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216049+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -24338,7 +24345,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:22:51.975136+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180060+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216075+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -24406,7 +24413,7 @@
       "district": "Paphos (Agios Theodoros)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:22:51.975928+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180062+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216078+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -24492,7 +24499,7 @@
       "address": "",
       "district": "Limassol (Agios Ioannis)",
       "first_seen_at": "2026-12-24T15:22:51.977500+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346938+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497754+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24540,7 +24547,7 @@
       "address": "",
       "district": "Nicosia (Kaimakli)",
       "first_seen_at": "2026-12-24T15:22:51.977999+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347000+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497844+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24588,7 +24595,7 @@
       "address": "",
       "district": "Nicosia (Lykabittos)",
       "first_seen_at": "2026-12-24T15:22:51.978593+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347013+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497863+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24636,7 +24643,7 @@
       "address": "",
       "district": "Limassol (Agios Ioannis)",
       "first_seen_at": "2026-12-24T15:22:51.979208+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347044+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497907+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24732,7 +24739,7 @@
       "address": "",
       "district": "Nicosia (Lakatameia - Agia Paraskevi)",
       "first_seen_at": "2026-12-24T15:22:51.980111+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346898+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497699+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24751,7 +24758,7 @@
       "address": "",
       "district": "Nicosia (Agioi Omologites)",
       "first_seen_at": "2026-12-24T15:22:51.980649+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346917+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497725+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24772,7 +24779,7 @@
       "address": "",
       "district": "Nicosia (Strovolos - Agios Vasileios)",
       "first_seen_at": "2026-12-24T15:22:51.981665+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347123+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.497958+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24820,7 +24827,7 @@
       "address": "",
       "district": "Limassol (Tsiflikoudia)",
       "first_seen_at": "2026-12-24T15:22:51.982343+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347192+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498007+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24868,7 +24875,7 @@
       "address": "",
       "district": "Limassol (Agia Fyla)",
       "first_seen_at": "2026-12-24T15:22:51.983455+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180157+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216207+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -24889,7 +24896,7 @@
       "district": "Limassol (Agios Athanasios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:13.938248+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180074+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216098+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -24958,7 +24965,7 @@
       "district": "Limassol (Zakaki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:20.513916+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180076+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216101+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25021,7 +25028,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:27.547035+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180092+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216119+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25089,7 +25096,7 @@
       "district": "Nicosia (Trypiotis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:33.803881+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180093+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216122+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25184,7 +25191,7 @@
       "district": "Nicosia (Strovolos - Agios Vasileios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:46.731786+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180116+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216159+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25245,7 +25252,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:53.139476+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180339+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216605+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25313,7 +25320,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:30:59.638776+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180143+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216184+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25406,7 +25413,7 @@
       "district": "Limassol (Omonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:31:25.996541+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180155+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216204+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25470,7 +25477,7 @@
       "district": "Nicosia (Aglantzia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-24T15:31:33.228843+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180161+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216214+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25539,7 +25546,7 @@
       "district": "Nicosia (Strovolos - Chryseleousa)",
       "subdistrict": null,
       "first_seen_at": "2026-12-25T07:01:12.637104+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180172+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216231+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -25742,7 +25749,7 @@
       "district": "Limassol (Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-25T07:01:25.709652+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180441+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216243+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -26399,7 +26406,7 @@
       "district": "Limassol (Kato Polemidia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-26T07:01:02.924747+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180421+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216764+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -26466,7 +26473,7 @@
       "district": "Limassol (Petrou Kai Pavlou)",
       "subdistrict": null,
       "first_seen_at": "2026-12-26T07:01:02.925612+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180147+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216190+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -26533,7 +26540,7 @@
       "district": "Limassol (Petrou Kai Pavlou)",
       "subdistrict": null,
       "first_seen_at": "2026-12-26T07:01:02.925981+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180149+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216193+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -26601,7 +26608,7 @@
       "district": "Limassol (Tsirion)",
       "subdistrict": null,
       "first_seen_at": "2026-12-26T07:01:02.926317+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180416+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216755+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27221,7 +27228,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.921135+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180381+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216693+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27283,7 +27290,7 @@
       "district": "Limassol (Kato Polemidia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.922168+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180382+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216696+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27352,7 +27359,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.922807+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180388+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216706+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27419,7 +27426,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.923711+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180394+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216718+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27484,7 +27491,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.924467+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180400+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216727+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27551,7 +27558,7 @@
       "district": "Nicosia (Lykabittos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.925320+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180406+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216737+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27618,7 +27625,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.926259+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180409+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216742+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -27686,7 +27693,7 @@
       "district": "Limassol (Apostolos Andreas)",
       "subdistrict": null,
       "first_seen_at": "2026-12-27T07:01:12.927038+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180411+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216745+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28033,7 +28040,8 @@
       "flags": [
         "type=offices",
         "price=7300"
-      ]
+      ],
+      "compacted": true
     },
     "bazaraki_6532434": {
       "source": "bazaraki.com",
@@ -28045,7 +28053,7 @@
       "address": "",
       "district": "Limassol (Agia Zoni)",
       "first_seen_at": "2026-12-27T07:02:04.467505+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348053+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498382+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -28066,7 +28074,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-28T07:01:09.525750+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180341+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216622+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28128,7 +28136,7 @@
       "district": "Limassol (Agios Nektarios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-28T07:01:09.526666+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180343+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216625+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28196,7 +28204,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-28T07:01:09.527078+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180283+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216501+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28260,7 +28268,7 @@
       "district": "Limassol (Potamos Germasogeias)",
       "subdistrict": null,
       "first_seen_at": "2026-12-28T07:01:09.527413+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180363+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216661+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28327,7 +28335,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-12-28T07:01:09.528041+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180368+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216670+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28392,7 +28400,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-12-28T07:01:09.528419+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180372+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216677+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28866,7 +28874,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:01.219808+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179937+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215893+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -28904,7 +28912,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:01.221275+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.179939+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.215898+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -28976,7 +28984,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:05.244561+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180090+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216116+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -29047,7 +29055,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.575134+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180125+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216172+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29115,7 +29123,7 @@
       "district": "Paphos (Kato Paphos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.576950+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180127+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216175+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29178,7 +29186,7 @@
       "district": "Nicosia (Agioi Omologites)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.578028+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180297+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216528+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29246,7 +29254,7 @@
       "district": "Limassol (Agia Fyla)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.578983+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180301+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216534+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29313,7 +29321,7 @@
       "district": "Limassol (Agios Ioannis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.579754+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180303+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216538+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29376,7 +29384,7 @@
       "district": "Larnaca (Larnaka - Finikoudes)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.580833+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180305+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216541+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29444,7 +29452,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.581584+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180307+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216544+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29512,7 +29520,7 @@
       "district": "Limassol (Agios Ioannis Lemesou)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.582266+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180308+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216546+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29574,7 +29582,7 @@
       "district": "Limassol (Agios Ioannis Lemesou)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T00:24:07.582894+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180309+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216549+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29640,7 +29648,7 @@
       "address": "",
       "district": "Limassol (Historical Center)",
       "first_seen_at": "2026-12-29T00:24:07.584257+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347278+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498130+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -29659,7 +29667,7 @@
       "address": "",
       "district": "Limassol (Agia Fyla)",
       "first_seen_at": "2026-12-29T00:24:07.584753+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347996+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498309+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -29677,7 +29685,7 @@
       "address": "",
       "district": "Nicosia (Strovolos - Dasoupolis)",
       "first_seen_at": "2026-12-29T00:24:07.585197+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348038+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498361+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -29698,7 +29706,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T06:54:14.762460+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180310+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216552+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29764,7 +29772,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T06:54:21.285443+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180291+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216517+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29827,7 +29835,7 @@
       "district": "Limassol (Agia Napa)",
       "subdistrict": null,
       "first_seen_at": "2026-12-29T06:54:28.096865+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180293+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216520+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -29947,7 +29955,10 @@
       "staged_at": "2026-12-29T06:55:24.439227+00:00",
       "sheet_link": "https://docs.google.com/spreadsheets/d/1PNXJg4aT5jeWYz9sqlQmE6yoz-Lvf6D8PgJFusPZCYE/edit#gid=498788918&rangeid=972575151",
       "telegram_message_id": 491,
-      "sent_at": "2026-12-29T06:55:34.035419+00:00"
+      "sent_at": "2026-12-29T06:55:34.035419+00:00",
+      "alt_urls": [
+        "https://www.bazaraki.com/adv/6872360_90-sqm-office-in-petrou-and-pavlou-limassol/"
+      ]
     },
     "bazaraki_6940514": {
       "source": "bazaraki.com",
@@ -29961,7 +29972,7 @@
       "district": "Paphos (Agios Pavlos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:11.683644+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180122+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216169+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30026,7 +30037,7 @@
       "district": "Nicosia (Lykabittos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:11.685139+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180259+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216453+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30091,7 +30102,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:11.687122+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180262+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216459+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30130,7 +30141,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:11.687677+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180263+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216462+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -30198,7 +30209,7 @@
       "district": "Limassol (Agios Nektarios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.086022+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180265+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216465+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30267,7 +30278,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.086614+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180267+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216469+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30335,7 +30346,7 @@
       "district": "Nicosia (Ag. Antonios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.087202+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180268+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216472+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30403,7 +30414,7 @@
       "district": "Limassol (Germasogeia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.088169+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180270+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216475+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30471,7 +30482,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.088881+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180271+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216478+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30535,7 +30546,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.089760+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180276+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216489+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30574,7 +30585,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.090471+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180278+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216492+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30642,7 +30653,7 @@
       "district": "Limassol (Neapolis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:01:15.091033+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180285+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216504+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30708,7 +30719,7 @@
       "address": "",
       "district": "Nicosia (Ag. Antonios)",
       "first_seen_at": "2026-12-30T07:01:15.092068+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348015+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498333+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -30726,7 +30737,7 @@
       "address": "",
       "district": "Nicosia (Lakatameia - Synoikismos Anthoupolis)",
       "first_seen_at": "2026-12-30T07:01:15.092538+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.348081+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498423+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -30747,7 +30758,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:54:10.275160+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180289+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216514+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -30950,7 +30961,7 @@
       "district": "Limassol (Kapsalos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-30T07:54:29.761617+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180247+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216432+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31015,7 +31026,7 @@
       "district": "Paphos (Agios Georgios)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:54.856880+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180204+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216266+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31083,7 +31094,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:54.858755+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180212+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216370+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -31153,7 +31164,7 @@
       "district": "Limassol (Petrou Kai Pavlou)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.252348+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180216+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216376+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31213,7 +31224,7 @@
       "district": "Paphos (Agios Nikolaos)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.252790+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180220+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216384+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31275,7 +31286,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.253147+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180222+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216387+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31343,7 +31354,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.253553+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180224+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216391+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31406,7 +31417,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.253994+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180225+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216394+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31471,7 +31482,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.254403+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180227+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216397+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31538,7 +31549,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.254832+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180228+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216400+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31601,7 +31612,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.255266+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180238+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216417+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31668,7 +31679,7 @@
       "district": "Limassol (Katholiki)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.255637+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180240+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216421+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31732,7 +31743,7 @@
       "district": "Nicosia (Trypiotis)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:00:57.256114+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180249+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216435+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31798,7 +31809,7 @@
       "address": "",
       "district": "Limassol (Germasogeia Tourist Area)",
       "first_seen_at": "2026-12-31T07:00:57.256991+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347260+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498107+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -31817,7 +31828,7 @@
       "address": "",
       "district": "Limassol (Historical Center)",
       "first_seen_at": "2026-12-31T07:00:57.257328+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347943+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498238+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -31836,7 +31847,7 @@
       "address": "",
       "district": "Nicosia (Lykabittos)",
       "first_seen_at": "2026-12-31T07:00:57.257611+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347959+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498260+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -31857,7 +31868,7 @@
       "district": "Limassol (Apostolos Andreas)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:54:02.756820+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180252+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216441+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -31921,7 +31932,7 @@
       "district": "Limassol (Limassol City Centre)",
       "subdistrict": null,
       "first_seen_at": "2026-12-31T07:54:09.443959+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.180453+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216771+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32091,7 +32102,7 @@
       "district": "Nicosia (Agios Savvas)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.188433+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.188435+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216281+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32159,7 +32170,7 @@
       "district": "Limassol (Agia Fyla)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.189480+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.189483+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216288+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32227,7 +32238,7 @@
       "district": "Limassol (Kato Polemidia)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.190044+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.190046+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216295+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32295,7 +32306,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.190560+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.190562+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216302+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32363,7 +32374,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.190965+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.190966+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216307+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32429,7 +32440,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.191263+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.191265+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216313+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32494,7 +32505,7 @@
       "district": "Limassol (Tsiflikoudia)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:00:57.192674+00:00",
-      "last_seen_at": "2027-01-01T07:00:57.192676+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216323+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -32568,7 +32579,7 @@
       "district": "Limassol (Historical Center)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:01:00.482685+00:00",
-      "last_seen_at": "2027-01-01T07:01:00.482701+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216331+00:00",
       "in_sheet": true,
       "alerted": true,
       "flags": [
@@ -32642,7 +32653,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:01:03.345542+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.345557+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216333+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32710,7 +32721,7 @@
       "district": "Limassol (Apostolos Andreas)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:01:03.346051+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346052+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216336+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32778,7 +32789,7 @@
       "district": "Limassol (Agia Zoni)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:01:03.346402+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346403+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216340+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32846,7 +32857,7 @@
       "district": "Limassol (Agios Nicolaos)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:01:03.346734+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.346736+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216343+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -32912,7 +32923,7 @@
       "address": "",
       "district": "Nicosia (Agios Andreas)",
       "first_seen_at": "2027-01-01T07:01:03.347678+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347679+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498188+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -32930,7 +32941,7 @@
       "address": "",
       "district": "Nicosia (Strovolos - Dasoupolis)",
       "first_seen_at": "2027-01-01T07:01:03.347915+00:00",
-      "last_seen_at": "2027-01-01T07:01:03.347916+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.498209+00:00",
       "in_sheet": false,
       "alerted": false,
       "rejected": true,
@@ -32951,7 +32962,7 @@
       "district": "Limassol (Agia Triada)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:53:52.857988+00:00",
-      "last_seen_at": "2027-01-01T07:53:52.858006+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216350+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -33019,7 +33030,7 @@
       "district": "Limassol (Mesa Geitonia)",
       "subdistrict": null,
       "first_seen_at": "2027-01-01T07:53:58.577602+00:00",
-      "last_seen_at": "2027-01-01T07:53:58.577604+00:00",
+      "last_seen_at": "2027-01-02T07:01:09.216446+00:00",
       "in_sheet": false,
       "alerted": false,
       "flags": [
@@ -33209,35 +33220,836 @@
         "residents_500_osm_raw": 1152
       },
       "scored_at": "2027-01-01T07:54:17.619272+00:00"
+    },
+    "bazaraki_6884933": {
+      "source": "bazaraki.com",
+      "id": "6884933",
+      "url": "https://www.bazaraki.com/adv/6884933_96m2-modern-office-of-in-agia-zoni-limassol/",
+      "title": "96m² modern office of in agia zoni, limassol",
+      "area_m2": 96.0,
+      "price_eur": 1600,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Agia Zoni)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.037975+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.037989+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "This 96 m² office in Limassol is part of a prestigious business center in Agia Zoni, near Anexartisias Street, with direct access to Limassol city center, banks, and all major amenities. Office Features: - 2 full floors (1st & 2nd) with open-plan areas - 1 small kitchen with 1 WC - Modern design - A/C on both floors - Video Entry System This versatile commercial space in Limassol is ideal for businesses seeking a modern and well-located premises. Suitable for a variety of uses, including office space, a nail or beauty salon, a hair salon, a wellness studio, an aesthetic clinic, or other professional services. Contact us today for a viewing!",
+      "geo_lat": 34.6813487,
+      "geo_lon": 33.0448857,
+      "geo_source": "detail",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/ca/f3/caf364a2d725af7acb7765b84e52abbc.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/ca/f3/caf364a2d725af7acb7765b84e52abbc.webp",
+        "https://cdn1.bazaraki.com/media/cache1/83/d6/83d61efb896f907d426ddd383091eeee.webp",
+        "https://cdn1.bazaraki.com/media/cache1/8a/92/8a92dfdf55ca2f347cf8fb9f26051bff.webp",
+        "https://cdn1.bazaraki.com/media/cache1/dd/62/dd628bc970f9523be1a7671f48855634.webp"
+      ],
+      "rejected": true,
+      "score": 89,
+      "score_data": {
+        "score": 89,
+        "formula": "cy-v1",
+        "residents_500": 8968,
+        "residents_1000": 28592,
+        "transit_300": 5,
+        "shops_300": 39,
+        "food_400": 31,
+        "offices_500": 21,
+        "edu_500": 4,
+        "competitors_200": 11,
+        "sea_500": false,
+        "nearest_dodo_km": 1.46,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 0.95,
+          "transit": 0.83,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 0.93,
+          "sea": 0.0,
+          "comp_penalty": 0.55,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 8968
+      },
+      "scored_at": "2027-01-02T07:01:47.067738+00:00"
+    },
+    "bazaraki_6884236": {
+      "source": "bazaraki.com",
+      "id": "6884236",
+      "url": "https://www.bazaraki.com/adv/6884236_office-in-agia-napa/",
+      "title": "Office in agia napa",
+      "area_m2": 120.0,
+      "price_eur": 3550,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Agia Napa)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.038626+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.038631+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.68227150945729,
+      "geo_lon": 33.04181744382346,
+      "geo_source": "detail_approx",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/9f/67/9f67475c3831953c8b715450dc2cbeac.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/9f/67/9f67475c3831953c8b715450dc2cbeac.webp",
+        "https://cdn1.bazaraki.com/media/cache1/fa/58/fa584df46b318ea6551228bd0a937947.webp",
+        "https://cdn1.bazaraki.com/media/cache1/88/83/8883f7b0711cd307ccf214121d57d744.webp",
+        "https://cdn1.bazaraki.com/media/cache1/3e/4c/3e4cb441b7f23e901654a2d74cd49934.webp",
+        "https://cdn1.bazaraki.com/media/cache1/03/f4/03f4869a73c636bab84fbb64d6963216.webp",
+        "https://cdn1.bazaraki.com/media/cache1/1e/4f/1e4fb35abc6f2ee280f66ca3ded31bc9.webp",
+        "https://cdn1.bazaraki.com/media/cache1/cb/22/cb22007ea286cf027377afd78e376811.webp",
+        "https://cdn1.bazaraki.com/media/cache1/cc/96/cc96032fba8648726909746b52735343.webp",
+        "https://cdn1.bazaraki.com/media/cache1/69/75/697507db4454f981c9af9b6a724eb75e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/9a/5b/9a5b5ce15d42aca36f87b8c8b2b04053.webp"
+      ],
+      "rejected": true,
+      "score": 89,
+      "score_data": {
+        "score": 89,
+        "formula": "cy-v1",
+        "residents_500": 8603,
+        "residents_1000": 30148,
+        "transit_300": 4,
+        "shops_300": 39,
+        "food_400": 26,
+        "offices_500": 17,
+        "edu_500": 4,
+        "competitors_200": 4,
+        "sea_500": false,
+        "nearest_dodo_km": 1.72,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 1.0,
+          "transit": 0.67,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 0.82,
+          "sea": 0.0,
+          "comp_penalty": 0.2,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 8603
+      },
+      "scored_at": "2027-01-02T07:01:37.222616+00:00"
+    },
+    "bazaraki_6884228": {
+      "source": "bazaraki.com",
+      "id": "6884228",
+      "url": "https://www.bazaraki.com/adv/6884228_office-in-agia-napa/",
+      "title": "Office in agia napa",
+      "area_m2": 105.0,
+      "price_eur": 3050,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Agia Napa)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.039120+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.039124+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.676300779962254,
+      "geo_lon": 33.04471635449727,
+      "geo_source": "detail_approx",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/7d/3b/7d3ba650f65185d77a80819067187037.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/7d/3b/7d3ba650f65185d77a80819067187037.webp",
+        "https://cdn1.bazaraki.com/media/cache1/da/82/da82d687047818c2132ea45a84d3c3ed.webp",
+        "https://cdn1.bazaraki.com/media/cache1/c9/06/c90695ac5f301544e8277465371925fa.webp",
+        "https://cdn1.bazaraki.com/media/cache1/ef/32/ef32e7b1e123eb5f39a87335a19ee53e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/1c/9e/1c9ed5bff69cf6c2076517901508d1a7.webp"
+      ],
+      "rejected": true,
+      "score": 79,
+      "score_data": {
+        "score": 79,
+        "formula": "cy-v1",
+        "residents_500": 5298,
+        "residents_1000": 19248,
+        "transit_300": 5,
+        "shops_300": 93,
+        "food_400": 122,
+        "offices_500": 25,
+        "edu_500": 21,
+        "competitors_200": 49,
+        "sea_500": true,
+        "nearest_dodo_km": 1.71,
+        "breakdown": {
+          "catchment": 0.66,
+          "secondary": 0.64,
+          "transit": 0.83,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 1.0,
+          "sea": 1.0,
+          "comp_penalty": 1.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 5298
+      },
+      "scored_at": "2027-01-02T07:01:38.649666+00:00"
+    },
+    "bazaraki_6872360": {
+      "source": "bazaraki.com",
+      "id": "6872360",
+      "url": "https://www.bazaraki.com/adv/6872360_90-sqm-office-in-petrou-and-pavlou-limassol/",
+      "title": "Office in petrou and pavlou, limassol",
+      "area_m2": 90.0,
+      "price_eur": 3500,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Petrou Kai Pavlou)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.041625+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.041632+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "duplicate_of:bazaraki_6865248",
+        "uncertain_floor",
+        "listed_as_office"
+      ],
+      "description": "Limassol City - Kapsalos, Office For rent, floor: 2nd. The property is 90 sq.m.. It is close to Public market, Super Market, City Center, Cafe/Restaurants, Local market, in Residential. It consists of 4 floors above basement. The property was built in 2026, and it has: 1 spaces, 1 bathrooms, 1 wc, 1 kitchens and it also has 2 parkings (2 Underground). It's heating is Personal with Electricity, Air conditioning are also available, it has Alluminum frames with Double glazed windows, energy certificate: A+ and its floors are Tiles. The property's status is: New development, Moderate condition, Under construction, it has City views view, Modern and it also has the following unique features and advantages: Elevator, Commercial road. Price: €3,800. Century 21 Cyprus",
+      "geo_lat": 34.68662337939899,
+      "geo_lon": 33.03103131467922,
+      "geo_source": "detail",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/ad/8a/ad8a7bfb408b3ce63f5734ccb2097d2f.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/ad/8a/ad8a7bfb408b3ce63f5734ccb2097d2f.webp",
+        "https://cdn1.bazaraki.com/media/cache1/91/54/915461f26ea09f7fb31fc71239d141ae.webp",
+        "https://cdn1.bazaraki.com/media/cache1/40/d7/40d78efac037773683af6e0425747e52.webp",
+        "https://cdn1.bazaraki.com/media/cache1/81/97/8197894b8b5d816c3ff337015ea93598.webp"
+      ],
+      "rejected": true,
+      "duplicate_of": "bazaraki_6865248"
+    },
+    "bazaraki_6943962": {
+      "source": "bazaraki.com",
+      "id": "6943962",
+      "url": "https://www.bazaraki.com/adv/6943962_office-in-city-center-larnaca/",
+      "title": "Office in city center, larnaca",
+      "area_m2": 150.0,
+      "price_eur": 3150,
+      "floor": "floor 2",
+      "address": "",
+      "district": "Larnaca (Larnaka - Agios Nikolaos)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.042789+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.042795+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "floor=floor 2"
+      ],
+      "description": "A spacious and versatile office situated in the heart of Larnaca, offering a convenient and professional working environment in a well-established central business location. Positioned on the second floor, the office features a practical layout that can accommodate a variety of professional and business activities. Its central location provides easy access to shops, banks, restaurants, public services and other everyday amenities, while offering excellent connectivity to the main roads and surrounding areas. An ideal choice for companies looking for a comfortable and well-positioned office space in central Larnaca.",
+      "geo_lat": 34.91697863,
+      "geo_lon": 33.61900091,
+      "geo_source": "detail",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/27/23/2723fd1804acc3f1d0c823ab0451f4ce.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/27/23/2723fd1804acc3f1d0c823ab0451f4ce.webp",
+        "https://cdn1.bazaraki.com/media/cache1/3c/5e/3c5ebcb20d5c7908515058fba82cd3ca.webp",
+        "https://cdn1.bazaraki.com/media/cache1/0a/e2/0ae24539e67f6d3d19650d2207c86c9c.webp",
+        "https://cdn1.bazaraki.com/media/cache1/10/d9/10d90cfc9b59edc46c942de9238a0330.webp",
+        "https://cdn1.bazaraki.com/media/cache1/58/9b/589b81aaca4ca79f6047811c64e4fe7e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/b3/67/b367dbacf12e6f92bc7cf97aef5c6958.webp"
+      ],
+      "rejected": true,
+      "score": 66,
+      "score_data": {
+        "score": 66,
+        "formula": "cy-v1",
+        "residents_500": 6357,
+        "residents_1000": 16302,
+        "transit_300": 10,
+        "shops_300": 40,
+        "food_400": 11,
+        "offices_500": 11,
+        "edu_500": 1,
+        "competitors_200": 4,
+        "sea_500": false,
+        "nearest_dodo_km": 33.51,
+        "breakdown": {
+          "catchment": 0.79,
+          "secondary": 0.54,
+          "transit": 1.0,
+          "retail": 1.0,
+          "food": 0.55,
+          "daytime": 0.38,
+          "sea": 0.0,
+          "comp_penalty": 0.2,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 6357
+      },
+      "scored_at": "2027-01-02T07:01:41.476301+00:00"
+    },
+    "bazaraki_6883697": {
+      "source": "bazaraki.com",
+      "id": "6883697",
+      "url": "https://www.bazaraki.com/adv/6883697_top-floor-office-agia-triada-limassol/",
+      "title": "Top floor office agia triada limassol",
+      "area_m2": 200.0,
+      "price_eur": 5500,
+      "floor": "upper floor",
+      "address": "",
+      "district": "Limassol (Agia Triada)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.043337+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.043341+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "floor=upper floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.6813317699077,
+      "geo_lon": 33.048433226476824,
+      "geo_source": "detail_approx",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/dd/cb/ddcb2dbc6859e7757f66905a8bb15cf3.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/dd/cb/ddcb2dbc6859e7757f66905a8bb15cf3.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f1/3c/f13c831c251c5a6a3fdbb1d9734ed9d0.webp",
+        "https://cdn1.bazaraki.com/media/cache1/3b/59/3b5990691c406c67375845c51fcf764e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/21/f9/21f9cc66293a06b93bfea174ab508c17.webp",
+        "https://cdn1.bazaraki.com/media/cache1/51/6e/516e5fb7e996ecb9678b2ac4511678c2.webp",
+        "https://cdn1.bazaraki.com/media/cache1/04/c7/04c7ef613d5295f8b4a571e5628b8456.webp",
+        "https://cdn1.bazaraki.com/media/cache1/6b/d8/6bd835a008afa0b1bde2b407a708e7e6.webp",
+        "https://cdn1.bazaraki.com/media/cache1/b6/2c/b62c80bcfd4ae1198c6283bc6824240a.webp",
+        "https://cdn1.bazaraki.com/media/cache1/6b/56/6b565ce7927fe37393301105cb33715f.webp",
+        "https://cdn1.bazaraki.com/media/cache1/99/d3/99d303ee61f0bacfb9a097f697acff8f.webp"
+      ],
+      "rejected": true,
+      "score": 90,
+      "score_data": {
+        "score": 90,
+        "formula": "cy-v1",
+        "residents_500": 10005,
+        "residents_1000": 26926,
+        "transit_300": 4,
+        "shops_300": 26,
+        "food_400": 23,
+        "offices_500": 19,
+        "edu_500": 3,
+        "competitors_200": 6,
+        "sea_500": true,
+        "nearest_dodo_km": 1.15,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 0.9,
+          "transit": 0.67,
+          "retail": 0.87,
+          "food": 1.0,
+          "daytime": 0.78,
+          "sea": 1.0,
+          "comp_penalty": 0.3,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 10005
+      },
+      "scored_at": "2027-01-02T07:01:40.136335+00:00"
+    },
+    "bazaraki_6943816": {
+      "source": "bazaraki.com",
+      "id": "6943816",
+      "url": "https://www.bazaraki.com/adv/6943816_offices-for-rent/",
+      "title": "Offices for rent",
+      "area_m2": 220.0,
+      "price_eur": 2600,
+      "floor": "floor 2",
+      "address": "",
+      "district": "Limassol (Ypsonas)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.043807+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.043811+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "floor=floor 2"
+      ],
+      "description": "Offices for rent, the hole 2nd Floor 220 square meters situated on Orfeos, 1 str. Ipsonas",
+      "geo_lat": 34.6822904866327,
+      "geo_lon": 32.97882280000172,
+      "geo_source": "detail",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/b5/83/b583bff6f0692dba4f6cf51878cf0fb8.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/b5/83/b583bff6f0692dba4f6cf51878cf0fb8.webp"
+      ],
+      "rejected": true,
+      "score": 9,
+      "score_data": {
+        "score": 9,
+        "formula": "cy-v1",
+        "residents_500": 1391,
+        "residents_1000": 2188,
+        "transit_300": 2,
+        "shops_300": 0,
+        "food_400": 1,
+        "offices_500": 1,
+        "edu_500": 0,
+        "competitors_200": 0,
+        "sea_500": false,
+        "nearest_dodo_km": 3.26,
+        "breakdown": {
+          "catchment": 0.17,
+          "secondary": 0.07,
+          "transit": 0.33,
+          "retail": 0.0,
+          "food": 0.05,
+          "daytime": 0.03,
+          "sea": 0.0,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 1391
+      },
+      "scored_at": "2027-01-02T07:01:54.848239+00:00"
+    },
+    "bazaraki_6943689": {
+      "source": "bazaraki.com",
+      "id": "6943689",
+      "url": "https://www.bazaraki.com/adv/6943689_office-space-in-kato-paphos-paphos/",
+      "title": "Office space in kato paphos, paphos",
+      "area_m2": 180.0,
+      "price_eur": 3200,
+      "floor": null,
+      "address": "",
+      "district": "Paphos (Kato Paphos)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.044397+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.044401+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "$2e",
+      "geo_lat": 34.76081150292059,
+      "geo_lon": 32.42634901903463,
+      "geo_source": "detail_approx",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/da/7c/da7c706e80e5bfe93858faf72895e24e.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/da/7c/da7c706e80e5bfe93858faf72895e24e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f0/e9/f0e9ec443d0dea94e34b366f013d7558.webp",
+        "https://cdn1.bazaraki.com/media/cache1/59/cf/59cf2db1a36fa2c01f88e1ad0d160d8e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/64/81/648149a929943e65114556837595b797.webp",
+        "https://cdn1.bazaraki.com/media/cache1/a5/73/a57364ebbc2db524e51437d567de3715.webp",
+        "https://cdn1.bazaraki.com/media/cache1/0f/f1/0ff155848c6a25056749792a50470188.webp",
+        "https://cdn1.bazaraki.com/media/cache1/77/95/7795440011f2e603b68d2774d71f417f.webp",
+        "https://cdn1.bazaraki.com/media/cache1/a4/eb/a4eb5a88aa94edb5f2143e073bf3c884.webp",
+        "https://cdn1.bazaraki.com/media/cache1/b5/17/b517c034843197bb89532e2886e46488.webp",
+        "https://cdn1.bazaraki.com/media/cache1/20/26/202602b36f906e44cb4391e0e1edbeb4.webp"
+      ],
+      "rejected": true,
+      "score": 21,
+      "score_data": {
+        "score": 21,
+        "formula": "cy-v1",
+        "residents_500": 2440,
+        "residents_1000": 9243,
+        "transit_300": 4,
+        "shops_300": 3,
+        "food_400": 4,
+        "offices_500": 1,
+        "edu_500": 0,
+        "competitors_200": 0,
+        "sea_500": false,
+        "nearest_dodo_km": 54.43,
+        "breakdown": {
+          "catchment": 0.3,
+          "secondary": 0.31,
+          "transit": 0.67,
+          "retail": 0.1,
+          "food": 0.2,
+          "daytime": 0.03,
+          "sea": 0.0,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 2440
+      },
+      "scored_at": "2027-01-02T07:01:45.725262+00:00"
+    },
+    "bazaraki_5910543": {
+      "source": "bazaraki.com",
+      "id": "5910543",
+      "url": "https://www.bazaraki.com/adv/5910543_office-ground-floor-office-nicosia-egkomi/",
+      "title": "Office, nicosia, egkomi",
+      "area_m2": 180.0,
+      "price_eur": 2000,
+      "floor": "ground floor",
+      "address": "",
+      "district": "Nicosia (Egkomi)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.045275+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.045278+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices"
+      ],
+      "description": "Option to rent less sqm space as fully serviced offices. Location • This office space is in Egkomi, near Griva Digeni avenue. • Within 10 minutes’ drive to Nicosia centre. External Features • Renovated in 2023 ground floor building. • Parking space for 4 cars. Internal Characteristics • The office has an internal area of 180sqm. • It consists of an entrance reception area, several partitioned office spaces, a storage room, a kitchenette and 2 w/c facilities. • Structured cabling. • A/C units covering all space. Advantages – Special Features • Quality well maintained office space. • Modern furniture. • Advanced copier machine. • 4 parking spaces for the office. • Secured entrance, cameras, and alarm system.",
+      "geo_lat": 35.153459420854,
+      "geo_lon": 33.313873222151,
+      "geo_source": "detail",
+      "published_at": "2026-12-28T07:01:11.044973+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/cd/83/cd83764e98d938084ca467ec3d9ebb33.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/cd/83/cd83764e98d938084ca467ec3d9ebb33.webp",
+        "https://cdn1.bazaraki.com/media/cache1/33/f7/33f7bd3a4bb7f169574407907a54e55e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/72/40/7240489f87825c7e73740000ce05c608.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f8/8b/f88bba09205ada68bf6a678a8fe5bbc4.webp",
+        "https://cdn1.bazaraki.com/media/cache1/ea/52/ea5228c19c69d37d67c3df7d38b0032d.webp",
+        "https://cdn1.bazaraki.com/media/cache1/7f/3b/7f3bec46b9cc8cf087d32f2bd041fd9c.webp",
+        "https://cdn1.bazaraki.com/media/cache1/e8/c8/e8c884d17181f5b5139b4b4d25698281.webp",
+        "https://cdn1.bazaraki.com/media/cache1/18/bb/18bb314b116920949984dfa4e0d9424a.webp",
+        "https://cdn1.bazaraki.com/media/cache1/cd/8d/cd8d729e86e7a2bfacd4c54591001336.webp",
+        "https://cdn1.bazaraki.com/media/cache1/3e/82/3e829903647759f8ad58046a704aaad7.webp"
+      ],
+      "rejected": true,
+      "score": 28,
+      "score_data": {
+        "score": 28,
+        "formula": "cy-v1",
+        "residents_500": 3873,
+        "residents_1000": 14925,
+        "transit_300": 2,
+        "shops_300": 0,
+        "food_400": 2,
+        "offices_500": 4,
+        "edu_500": 2,
+        "competitors_200": 0,
+        "sea_500": false,
+        "nearest_dodo_km": 3.99,
+        "breakdown": {
+          "catchment": 0.48,
+          "secondary": 0.5,
+          "transit": 0.33,
+          "retail": 0.0,
+          "food": 0.1,
+          "daytime": 0.3,
+          "sea": 0.0,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 3873
+      },
+      "scored_at": "2027-01-02T07:01:55.869140+00:00"
+    },
+    "bazaraki_5910588": {
+      "source": "bazaraki.com",
+      "id": "5910588",
+      "url": "https://www.bazaraki.com/adv/5910588_office-standard-office-nicosia-nicosia-center-agioi-omologites/",
+      "title": "Office, nicosia, nicosia center, agioi omologites",
+      "area_m2": 120.0,
+      "price_eur": 1600,
+      "floor": null,
+      "address": "",
+      "district": "Nicosia (Agioi Omologites)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:11.045875+00:00",
+      "last_seen_at": "2027-01-02T07:01:11.045878+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices",
+        "uncertain_floor"
+      ],
+      "description": "Location - The office is conveniently situated in Agioi Omologites, near Nikis street.",
+      "geo_lat": 35.159387,
+      "geo_lon": 33.359382,
+      "geo_source": "detail",
+      "published_at": "2026-12-28T07:01:11.045773+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/6a/6c/6a6cb42cf8fe4d77749e3b265112665a.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/6a/6c/6a6cb42cf8fe4d77749e3b265112665a.webp",
+        "https://cdn1.bazaraki.com/media/cache1/05/72/0572c836b19051c413fcf0e41c7ae8ef.webp",
+        "https://cdn1.bazaraki.com/media/cache1/a2/cc/a2ccb6cb3d9ce973573b4b53efe05ae0.webp",
+        "https://cdn1.bazaraki.com/media/cache1/86/12/861267c34410591f8fd3556b8a4edfd9.webp",
+        "https://cdn1.bazaraki.com/media/cache1/01/ec/01ec47ac1352bc0321c239e8fd8e1a91.webp",
+        "https://cdn1.bazaraki.com/media/cache1/27/b9/27b9a26f558403382c8cd83957de78d4.webp",
+        "https://cdn1.bazaraki.com/media/cache1/b7/2d/b72dc266c725b6562225d0c837eeb0c1.webp",
+        "https://cdn1.bazaraki.com/media/cache1/16/1f/161f795656177ec82cdfcdebf656d4c2.webp",
+        "https://cdn1.bazaraki.com/media/cache1/ba/57/ba5749fadff311a692091fc768d58363.webp"
+      ],
+      "rejected": true,
+      "score": 83,
+      "score_data": {
+        "score": 83,
+        "formula": "cy-v1",
+        "residents_500": 8426,
+        "residents_1000": 26137,
+        "transit_300": 3,
+        "shops_300": 49,
+        "food_400": 20,
+        "offices_500": 28,
+        "edu_500": 2,
+        "competitors_200": 8,
+        "sea_500": false,
+        "nearest_dodo_km": 0.34,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 0.87,
+          "transit": 0.5,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 0.9,
+          "sea": 0.0,
+          "comp_penalty": 0.4,
+          "cannib_penalty": 0.43
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 8426
+      },
+      "scored_at": "2027-01-02T07:01:54.184209+00:00"
+    },
+    "bazaraki_6926443": {
+      "source": "bazaraki.com",
+      "id": "6926443",
+      "url": "https://www.bazaraki.com/adv/6926443_medical-office/",
+      "title": "Medical office",
+      "area_m2": 98.0,
+      "price_eur": 1900,
+      "floor": "ground floor",
+      "address": "",
+      "district": "Limassol (Agia Zoni)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:21.535029+00:00",
+      "last_seen_at": "2027-01-02T07:01:21.535033+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices"
+      ],
+      "description": "MEDICAL OFFICE FOR RENT – A medical office available for rent on the 2nd floor, opposite Polyclinic Ygeia. The office has an approximate covered area of 98 m² and comprises: 1 reception area 3 separate rooms 1 small kitchen area 2 toilets, one of which includes a shower Air-conditioning units Additional facilities: 1 covered parking space on the ground floor 1 storage room on the ground floor Ideally suited for medical professionals and healthcare-related practices. Location: opposite Polyclinic Ygeia. Price 1900euros, plus 70euros common expenses.",
+      "geo_lat": 34.68520796999997,
+      "geo_lon": 33.044207483635894,
+      "geo_source": "detail",
+      "published_at": "2026-12-26T07:01:21.534792+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/91/fb/91fbc69dcf7c20e7d1c9d167c10b5682.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/91/fb/91fbc69dcf7c20e7d1c9d167c10b5682.webp",
+        "https://cdn1.bazaraki.com/media/cache1/5f/3c/5f3c5b232ba7dd8ba472d056c1327f30.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f6/a2/f6a2c015180b66c6be761de6cdf652e6.webp",
+        "https://cdn1.bazaraki.com/media/cache1/2f/1d/2f1dad5f8c8b5a6fe357afe2453318b0.webp",
+        "https://cdn1.bazaraki.com/media/cache1/a1/71/a1711897572cf30e7abe496a2496d8b5.webp",
+        "https://cdn1.bazaraki.com/media/cache1/c4/91/c49117ddad5d924b02deb647d41d5ef9.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f6/ba/f6baaebcfd2bf104c5962cb49c1b044b.webp",
+        "https://cdn1.bazaraki.com/media/cache1/56/84/56844bc26c8aacb4908de63e56a12b22.webp",
+        "https://cdn1.bazaraki.com/media/cache1/3d/c1/3dc1fbefc7e08a44e03acdf79bde1d28.webp",
+        "https://cdn1.bazaraki.com/media/cache1/7f/cf/7fcfd987459578e7401739a1afd2ba18.webp"
+      ],
+      "rejected": true,
+      "score": 89,
+      "score_data": {
+        "score": 89,
+        "formula": "cy-v1",
+        "residents_500": 9883,
+        "residents_1000": 33870,
+        "transit_300": 1,
+        "shops_300": 33,
+        "food_400": 23,
+        "offices_500": 22,
+        "edu_500": 6,
+        "competitors_200": 4,
+        "sea_500": false,
+        "nearest_dodo_km": 1.48,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 1.0,
+          "transit": 0.17,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 1.0,
+          "sea": 0.0,
+          "comp_penalty": 0.2,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 9883
+      },
+      "scored_at": "2027-01-02T07:01:44.550515+00:00"
+    },
+    "bazaraki_6927134": {
+      "source": "bazaraki.com",
+      "id": "6927134",
+      "url": "https://www.bazaraki.com/adv/6927134_spacious-ground-floor-commercial-premises-in-katholiki-limassol/",
+      "title": "Spacious ground floor commercial premises in katholiki, limassol",
+      "area_m2": 100.0,
+      "price_eur": 2000,
+      "floor": "ground floor",
+      "address": "",
+      "district": "Limassol (Katholiki)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:01:35.493734+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.493738+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "type=offices"
+      ],
+      "description": "$2f",
+      "geo_lat": 34.6836090770671,
+      "geo_lon": 33.03435876334386,
+      "geo_source": "detail",
+      "published_at": "2026-12-26T07:01:35.493604+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/66/bc/66bce09915ed65740c075c835af485e3.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/66/bc/66bce09915ed65740c075c835af485e3.webp",
+        "https://cdn1.bazaraki.com/media/cache1/7c/c0/7cc0b9a040a4666a131b10343bf1f7eb.webp",
+        "https://cdn1.bazaraki.com/media/cache1/7b/60/7b6060c747da242ca2ed094c3f2cb665.webp",
+        "https://cdn1.bazaraki.com/media/cache1/f9/95/f99559ff8ce2ea6dce5998e736c1844e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/84/87/84870402f581c3dcc458d858c787c37d.webp",
+        "https://cdn1.bazaraki.com/media/cache1/42/07/4207d2285daacc4258bc9230e2fdb1a7.webp"
+      ],
+      "rejected": true,
+      "score": 88,
+      "score_data": {
+        "score": 88,
+        "formula": "cy-v1",
+        "residents_500": 7077,
+        "residents_1000": 26917,
+        "transit_300": 10,
+        "shops_300": 33,
+        "food_400": 19,
+        "offices_500": 15,
+        "edu_500": 7,
+        "competitors_200": 2,
+        "sea_500": false,
+        "nearest_dodo_km": 2.38,
+        "breakdown": {
+          "catchment": 0.88,
+          "secondary": 0.9,
+          "transit": 1.0,
+          "retail": 1.0,
+          "food": 0.95,
+          "daytime": 1.0,
+          "sea": 0.0,
+          "comp_penalty": 0.1,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 7077
+      },
+      "scored_at": "2027-01-02T07:01:42.978126+00:00"
+    },
+    "bazaraki_5910552": {
+      "source": "bazaraki.com",
+      "id": "5910552",
+      "url": "https://www.bazaraki.com/adv/5910552_office-whole-floor-office-nicosia-nicosia-center-lykavitos/",
+      "area_m2": 220.0,
+      "price_eur": 1600,
+      "floor": "floor 8",
+      "address": "",
+      "district": "Nicosia (Lykabittos)",
+      "first_seen_at": "2027-01-02T07:01:35.499159+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.499162+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "floor=floor 8",
+        "price_per_m2=7.3"
+      ]
+    },
+    "bazaraki_5910550": {
+      "source": "bazaraki.com",
+      "id": "5910550",
+      "url": "https://www.bazaraki.com/adv/5910550_office-whole-floor-office-nicosia-nicosia-center-lykavitos/",
+      "area_m2": 220.0,
+      "price_eur": 1500,
+      "floor": "floor 4",
+      "address": "",
+      "district": "Nicosia (Lykabittos)",
+      "first_seen_at": "2027-01-02T07:01:35.499700+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.499703+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "floor=floor 4",
+        "price_per_m2=6.8"
+      ]
+    },
+    "bazaraki_5910549": {
+      "source": "bazaraki.com",
+      "id": "5910549",
+      "url": "https://www.bazaraki.com/adv/5910549_office-whole-floor-office-nicosia-nicosia-center-lykavitos/",
+      "area_m2": 220.0,
+      "price_eur": 1500,
+      "floor": "floor 3",
+      "address": "",
+      "district": "Nicosia (Lykabittos)",
+      "first_seen_at": "2027-01-02T07:01:35.500239+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.500241+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "floor=floor 3",
+        "price_per_m2=6.8"
+      ]
+    },
+    "bazaraki_5910547": {
+      "source": "bazaraki.com",
+      "id": "5910547",
+      "url": "https://www.bazaraki.com/adv/5910547_office-whole-floor-office-nicosia-nicosia-center-lykavitos/",
+      "area_m2": 220.0,
+      "price_eur": 1300,
+      "floor": "floor 2",
+      "address": "",
+      "district": "Nicosia (Lykabittos)",
+      "first_seen_at": "2027-01-02T07:01:35.500792+00:00",
+      "last_seen_at": "2027-01-02T07:01:35.500794+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "rejected": true,
+      "flags": [
+        "floor=floor 2",
+        "price_per_m2=5.9"
+      ]
     }
   },
   "pending_candidates": [
-    {
-      "id": "6926443",
-      "title": "Medical office",
-      "price": 1900,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/40/68/40689d7d4808b08567523161e6644773.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6926443_medical-office/",
-      "district_label": "Limassol — Limassol - Agia Zoni",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 98.0
-    },
-    {
-      "id": "6927134",
-      "title": "Spacious ground floor commercial premises in katholiki, limassol",
-      "price": 2000,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/27/e7/27e7e2c2a7e63f28f04f34fee54213f0.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6927134_spacious-ground-floor-commercial-premises-in-katholiki-limassol/",
-      "district_label": "Limassol — Limassol - Katholiki",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 100.0
-    },
     {
       "id": "6927420",
       "title": "Office, standard office, limassol, agios nicolaos",
@@ -33265,48 +34077,42 @@
       "area": 160.0
     }
   ],
-  "source_cooldown": {
-    "bazaraki": {
-      "fails": 0,
-      "until": 1798844030.9896765
-    },
-    "zyprus": {
-      "fails": 0,
-      "until": 1798844030.9896765
-    }
-  },
+  "source_cooldown": {},
   "last_sweep_health": {
-    "at": "2027-01-01T21:26:41.774246+00:00",
-    "by_source": {},
-    "down": [
-      "bazaraki",
-      "zyprus"
-    ]
+    "at": "2027-01-02T07:01:09.215463+00:00",
+    "by_source": {
+      "bazaraki": {
+        "cards": 541,
+        "parsed": 518
+      },
+      "zyprus": {
+        "cards": 29,
+        "parsed": 29
+      }
+    },
+    "down": []
   },
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2027-01-01T21:26:41.786908+00:00",
+  "last_cycle_at": "2027-01-02T07:01:55.869165+00:00",
   "daily_stats": {
-    "date": "2027-01-01",
-    "runs": 15,
-    "sweep_last": 0,
-    "new": 14,
-    "checked": 72,
-    "rejects": 14,
-    "passes": 2,
-    "duplicates": 0
+    "date": "2027-01-02",
+    "runs": 1,
+    "sweep_last": 570,
+    "new": 10,
+    "checked": 12,
+    "rejects": 11,
+    "passes": 0,
+    "duplicates": 1
   },
   "last_cycle_stats": {
-    "at": "2027-01-01T21:26:41.799906+00:00",
-    "sweep_raw": 0,
-    "new": 0,
+    "at": "2027-01-02T07:01:55.903931+00:00",
+    "sweep_raw": 570,
+    "new": 10,
     "passes": 0,
-    "rejects": 0,
-    "sources_down": [
-      "bazaraki",
-      "zyprus"
-    ]
+    "rejects": 11,
+    "sources_down": []
   },
   "sent_messages": {
     "86": {
@@ -33765,10 +34571,10 @@
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2027-01-01T21:26:52.598670+00:00"
+    "updated_at": "2027-01-02T07:10:22.123127+00:00"
   },
   "canary": {
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "results": {
       "bazaraki_sweep": "ok",
       "zyprus_sweep": "ok",
