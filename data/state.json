@@ -30830,55 +30830,15 @@
         "type=offices",
         "uncertain_floor"
       ],
-      "description": "$2e",
       "geo_lat": 34.67721332071103,
       "geo_lon": 33.049417734146125,
       "geo_source": "detail",
       "published_at": "2026-12-23T07:54:16.998829+00:00",
       "photo_url": "https://cdn1.bazaraki.com/media/cache1/02/9a/029a14bcff13029c47f8038fd2fc1bd5.webp",
-      "photo_urls": [
-        "https://cdn1.bazaraki.com/media/cache1/02/9a/029a14bcff13029c47f8038fd2fc1bd5.webp",
-        "https://cdn1.bazaraki.com/media/cache1/72/2b/722bd1b91f2ff3b0820c1814a7cda7dc.webp",
-        "https://cdn1.bazaraki.com/media/cache1/7d/57/7d57118b084abe718fae02345d1dea0c.webp",
-        "https://cdn1.bazaraki.com/media/cache1/f0/89/f089554015032dcb36cd9e72b43be67f.webp",
-        "https://cdn1.bazaraki.com/media/cache1/7a/a6/7aa621e1e92f791fef071a5956b875a2.webp",
-        "https://cdn1.bazaraki.com/media/cache1/73/9b/739bb49681da6a4f7e037b4073035292.webp",
-        "https://cdn1.bazaraki.com/media/cache1/63/12/6312969c5b58b6872add99c2ef4ceb62.webp",
-        "https://cdn1.bazaraki.com/media/cache1/02/32/0232672e94b1d00adde9266497af23da.webp",
-        "https://cdn1.bazaraki.com/media/cache1/d4/d5/d4d55b78239c504a1f2135a8b08b871a.webp",
-        "https://cdn1.bazaraki.com/media/cache1/7f/10/7f1036a482f6b21348487b5d13045c1a.webp"
-      ],
       "rejected": true,
       "score": 71,
-      "score_data": {
-        "score": 71,
-        "formula": "cy-v1",
-        "residents_500": 5112,
-        "residents_1000": 16935,
-        "transit_300": 4,
-        "shops_300": 35,
-        "food_400": 36,
-        "offices_500": 18,
-        "edu_500": 1,
-        "competitors_200": 17,
-        "sea_500": true,
-        "nearest_dodo_km": 1.3,
-        "breakdown": {
-          "catchment": 0.64,
-          "secondary": 0.56,
-          "transit": 0.67,
-          "retail": 1.0,
-          "food": 1.0,
-          "daytime": 0.55,
-          "sea": 1.0,
-          "comp_penalty": 0.85,
-          "cannib_penalty": 0.0
-        },
-        "pop_source": "hybrid",
-        "residents_500_kontur": null,
-        "residents_500_osm_raw": 5112
-      },
-      "scored_at": "2026-12-30T07:54:31.911839+00:00"
+      "scored_at": "2026-12-30T07:54:31.911839+00:00",
+      "compacted": true
     },
     "bazaraki_6865221": {
       "source": "bazaraki.com",
@@ -30899,55 +30859,15 @@
         "type=offices",
         "uncertain_floor"
       ],
-      "description": "$2e",
       "geo_lat": 35.15204909815745,
       "geo_lon": 33.35916384014508,
       "geo_source": "detail",
       "published_at": "2026-12-23T07:54:23.181639+00:00",
       "photo_url": "https://cdn1.bazaraki.com/media/cache1/96/7d/967d1fc8b176cd7c9e6c351741e08f22.webp",
-      "photo_urls": [
-        "https://cdn1.bazaraki.com/media/cache1/96/7d/967d1fc8b176cd7c9e6c351741e08f22.webp",
-        "https://cdn1.bazaraki.com/media/cache1/e5/4a/e54af2318f9ada79523227ab227b95e7.webp",
-        "https://cdn1.bazaraki.com/media/cache1/72/53/72532872073d56b5c10482b63fa9802c.webp",
-        "https://cdn1.bazaraki.com/media/cache1/37/7c/377c686301a28dd2522d23dc429c183e.webp",
-        "https://cdn1.bazaraki.com/media/cache1/82/cc/82cc4022acd50c56794db85441d5b9fa.webp",
-        "https://cdn1.bazaraki.com/media/cache1/c2/29/c2292694162f9b9340f5c105107a51de.webp",
-        "https://cdn1.bazaraki.com/media/cache1/12/17/1217da93e2211c22901e22a26dccac7a.webp",
-        "https://cdn1.bazaraki.com/media/cache1/27/15/27159ca2e826496d1f478d852fc74a01.webp",
-        "https://cdn1.bazaraki.com/media/cache1/63/76/6376a1ff9321041ff9befda6d0b9ddc7.webp",
-        "https://cdn1.bazaraki.com/media/cache1/6a/04/6a049d3468b61aa8201f69c05354950a.webp"
-      ],
       "rejected": true,
       "score": 74,
-      "score_data": {
-        "score": 74,
-        "formula": "cy-v1",
-        "residents_500": 6143,
-        "residents_1000": 28769,
-        "transit_300": 5,
-        "shops_300": 34,
-        "food_400": 7,
-        "offices_500": 34,
-        "edu_500": 3,
-        "competitors_200": 2,
-        "sea_500": false,
-        "nearest_dodo_km": 0.53,
-        "breakdown": {
-          "catchment": 0.77,
-          "secondary": 0.96,
-          "transit": 0.83,
-          "retail": 1.0,
-          "food": 0.35,
-          "daytime": 1.0,
-          "sea": 0.0,
-          "comp_penalty": 0.1,
-          "cannib_penalty": 0.11
-        },
-        "pop_source": "hybrid",
-        "residents_500_kontur": null,
-        "residents_500_osm_raw": 6143
-      },
-      "scored_at": "2026-12-30T07:54:33.843079+00:00"
+      "scored_at": "2026-12-30T07:54:33.843079+00:00",
+      "compacted": true
     },
     "bazaraki_6928686": {
       "source": "bazaraki.com",
@@ -34047,36 +33967,148 @@
         "floor=floor 2",
         "price_per_m2=5.9"
       ]
+    },
+    "bazaraki_6927420": {
+      "source": "bazaraki.com",
+      "id": "6927420",
+      "url": "https://www.bazaraki.com/adv/6927420_office-standard-office-limassol-agios-nicolaos/",
+      "title": "Office, standard office, limassol, agios nicolaos",
+      "area_m2": 105.0,
+      "price_eur": 1900,
+      "floor": "floor 2",
+      "address": "",
+      "district": "Limassol (Agios Nicolaos)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:53:47.037674+00:00",
+      "last_seen_at": "2027-01-02T07:53:47.037680+00:00",
+      "in_sheet": false,
+      "alerted": false,
+      "flags": [
+        "floor=floor 2"
+      ],
+      "description": "Ideally located in the central area of Agios Nikolaos, Griva Digeni Avenue, this office space offers a practical and functional working environment, suitable for businesses seeking a convenient and accessible business location. Property Features: • Internal area: 105 m² • 2nd floor • Open plan layout • Kitchenette • 1 WC • A/C units An excellent choice for companies looking for a conveniently located office space in the heart of Agios Nikolaos. ✧ Contact us today to arrange a viewing. ✧ ST",
+      "geo_lat": 34.6884159,
+      "geo_lon": 33.0564643,
+      "geo_source": "detail",
+      "published_at": "2026-12-26T07:53:47.036502+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/12/4b/124b250ae277e64be7f8fa223f7c722b.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/12/4b/124b250ae277e64be7f8fa223f7c722b.webp",
+        "https://cdn1.bazaraki.com/media/cache1/28/63/2863030c0a0700644d941ca6391ec77b.webp",
+        "https://cdn1.bazaraki.com/media/cache1/03/04/030410a319973edcd71601d13f802e3c.webp",
+        "https://cdn1.bazaraki.com/media/cache1/20/ec/20ec71c4b08461642cc25bb815c1651e.webp",
+        "https://cdn1.bazaraki.com/media/cache1/9b/f7/9bf73ab4bd0af6f03c887c4e86472a60.webp"
+      ],
+      "rejected": true,
+      "score": 88,
+      "score_data": {
+        "score": 88,
+        "formula": "cy-v1",
+        "residents_500": 10843,
+        "residents_1000": 35155,
+        "transit_300": 4,
+        "shops_300": 72,
+        "food_400": 27,
+        "offices_500": 28,
+        "edu_500": 1,
+        "competitors_200": 4,
+        "sea_500": false,
+        "nearest_dodo_km": 0.54,
+        "breakdown": {
+          "catchment": 1.0,
+          "secondary": 1.0,
+          "transit": 0.67,
+          "retail": 1.0,
+          "food": 1.0,
+          "daytime": 0.8,
+          "sea": 0.0,
+          "comp_penalty": 0.2,
+          "cannib_penalty": 0.09
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 10843
+      },
+      "scored_at": "2027-01-02T07:53:56.057547+00:00"
+    },
+    "bazaraki_6928028": {
+      "source": "bazaraki.com",
+      "id": "6928028",
+      "url": "https://www.bazaraki.com/adv/6928028_office-in-limassol-mesa-geitonia/",
+      "title": "Office in limassol mesa geitonia",
+      "area_m2": 160.0,
+      "price_eur": 2500,
+      "floor": null,
+      "address": "",
+      "district": "Limassol (Mesa Geitonia)",
+      "subdistrict": null,
+      "first_seen_at": "2027-01-02T07:53:52.841131+00:00",
+      "last_seen_at": "2027-01-02T07:53:52.841136+00:00",
+      "in_sheet": true,
+      "alerted": true,
+      "flags": [
+        "uncertain_floor",
+        "listed_as_office",
+        "approx_pin"
+      ],
+      "description": "An office space of 160 m² is available for rent in the Mesa Geitonia area of ​​Limassol. The layout includes 5 private offices, a separate meeting/conference room, a reception area, a server room, a kitchenette, and 3 restrooms. The property boasts an excellent location with great transport accessibility. It is situated in a strategic spot on Spyrou Kyprianou Avenue, offering easy access to the Limassol–Nicosia highway, Makariou Avenue, and the seafront. All essential amenities—such as banks, restaurants, cafés, shops, and various business services—are located in the immediate vicinity.",
+      "geo_lat": 34.69458852138369,
+      "geo_lon": 33.05159573803967,
+      "geo_source": "detail_approx",
+      "published_at": "2026-12-26T07:53:52.839066+00:00",
+      "photo_url": "https://cdn1.bazaraki.com/media/cache1/0c/64/0c64a9b882cfbd1ed5d7d5bc060de125.webp",
+      "photo_urls": [
+        "https://cdn1.bazaraki.com/media/cache1/0c/64/0c64a9b882cfbd1ed5d7d5bc060de125.webp",
+        "https://cdn1.bazaraki.com/media/cache1/0c/0f/0c0f0c129e25ff82bc6989da4365927d.webp",
+        "https://cdn1.bazaraki.com/media/cache1/04/f1/04f19d761c78c4a95b2dd384ef85c2d6.webp",
+        "https://cdn1.bazaraki.com/media/cache1/4d/25/4d252ea1a417b6cd11cfdb853bde8c4c.webp",
+        "https://cdn1.bazaraki.com/media/cache1/20/ff/20ffe91bf85e3c870da5dbe253589956.webp",
+        "https://cdn1.bazaraki.com/media/cache1/c4/4f/c44f887202d3d58d9c1e234735805013.webp",
+        "https://cdn1.bazaraki.com/media/cache1/cd/25/cd2504c8282dc7641a9ce73ce710f123.webp",
+        "https://cdn1.bazaraki.com/media/cache1/2f/57/2f57a6b276d1e6e2a107b09155f2e6e4.webp",
+        "https://cdn1.bazaraki.com/media/cache1/61/0e/610efe9f2dfe23340a3fc50089eb8b0f.webp",
+        "https://cdn1.bazaraki.com/media/cache1/38/da/38da2cd5defaa8d330739c0199ad5269.webp"
+      ],
+      "rejected": false,
+      "score": 49,
+      "score_data": {
+        "score": 49,
+        "formula": "cy-v1",
+        "residents_500": 7006,
+        "residents_1000": 29774,
+        "transit_300": 3,
+        "shops_300": 0,
+        "food_400": 1,
+        "offices_500": 5,
+        "edu_500": 5,
+        "competitors_200": 0,
+        "sea_500": false,
+        "nearest_dodo_km": 1.36,
+        "breakdown": {
+          "catchment": 0.88,
+          "secondary": 0.99,
+          "transit": 0.5,
+          "retail": 0.0,
+          "food": 0.05,
+          "daytime": 0.62,
+          "sea": 0.0,
+          "comp_penalty": 0.0,
+          "cannib_penalty": 0.0
+        },
+        "pop_source": "hybrid",
+        "residents_500_kontur": null,
+        "residents_500_osm_raw": 7006,
+        "geo_source": "detail_approx"
+      },
+      "scored_at": "2027-01-02T07:53:54.105412+00:00",
+      "description_ru": "160 m² office space with 5 private offices, conference room, reception, server room, kitchenette, and 3 restrooms.\nLocated on Spyrou Kyprianou Avenue with transport accessibility and proximity to highway, Makariou Avenue, and amenities.",
+      "staged_at": "2027-01-02T07:54:04.117771+00:00",
+      "sheet_link": "https://docs.google.com/spreadsheets/d/1PNXJg4aT5jeWYz9sqlQmE6yoz-Lvf6D8PgJFusPZCYE/edit#gid=498788918&rangeid=1658472890",
+      "telegram_message_id": 523,
+      "sent_at": "2027-01-02T07:54:15.164372+00:00"
     }
   },
-  "pending_candidates": [
-    {
-      "id": "6927420",
-      "title": "Office, standard office, limassol, agios nicolaos",
-      "price": 1900,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/a5/ee/a5ee0f29f9ddf932c68918dbc267b623.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6927420_office-standard-office-limassol-agios-nicolaos/",
-      "district_label": "Limassol — Limassol - Agios Nicolaos",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 105.0
-    },
-    {
-      "id": "6928028",
-      "title": "Office in limassol mesa geitonia",
-      "price": 2500,
-      "thumb": "https://cdn1.bazaraki.com/media/cache1/e1/8c/e18c2d9c2106a15c39333e462ee21df7.webp",
-      "date": "1 week ago",
-      "url": "https://www.bazaraki.com/adv/6928028_office-in-limassol-mesa-geitonia/",
-      "district_label": "Limassol — Limassol - Mesa Geitonia",
-      "municipality": "Limassol",
-      "type": "Offices",
-      "source": "bazaraki.com",
-      "area": 160.0
-    }
-  ],
+  "pending_candidates": [],
   "source_cooldown": {},
   "last_sweep_health": {
     "at": "2027-01-02T07:01:09.215463+00:00",
@@ -34095,23 +34127,23 @@
   "send_defers": {
     "bazaraki_6690535": 1
   },
-  "last_cycle_at": "2027-01-02T07:01:55.869165+00:00",
+  "last_cycle_at": "2027-01-02T07:53:56.057584+00:00",
   "daily_stats": {
     "date": "2027-01-02",
-    "runs": 1,
-    "sweep_last": 570,
+    "runs": 2,
+    "sweep_last": 0,
     "new": 10,
-    "checked": 12,
-    "rejects": 11,
-    "passes": 0,
+    "checked": 14,
+    "rejects": 12,
+    "passes": 1,
     "duplicates": 1
   },
   "last_cycle_stats": {
-    "at": "2027-01-02T07:01:55.903931+00:00",
-    "sweep_raw": 570,
-    "new": 10,
-    "passes": 0,
-    "rejects": 11,
+    "at": "2027-01-02T07:53:56.078682+00:00",
+    "sweep_raw": 0,
+    "new": 0,
+    "passes": 1,
+    "rejects": 1,
     "sources_down": []
   },
   "sent_messages": {
@@ -34566,12 +34598,16 @@
     "515": {
       "listing_key": "bazaraki_6881805",
       "sent_at": "2027-01-01T07:02:27.580643+00:00"
+    },
+    "523": {
+      "listing_key": "bazaraki_6928028",
+      "sent_at": "2027-01-02T07:54:15.164372+00:00"
     }
   },
   "feedback_aggregates": {
     "by_district": {},
     "source": "sheet_col_K",
-    "updated_at": "2027-01-02T07:10:22.123127+00:00"
+    "updated_at": "2027-01-02T07:54:26.891613+00:00"
   },
   "canary": {
     "date": "2027-01-02",
